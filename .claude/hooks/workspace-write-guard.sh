@@ -18,8 +18,12 @@
 #      `.gitignore`, `.env`, `.env.*`) is exempt — these are Claude Code/repo
 #      infra, not FS/TS/scratchpad deliverables, so §4's containment intent
 #      doesn't apply to them. Root-level only (not matched inside subfolders).
+#   3. `.agents/` (the Antigravity adapter GENERATED from .claude/ by
+#      .claude/scripts/agy-build.ps1) is locked exactly like `.claude/` (same
+#      `.claude/.unlock` sentinel), so nobody hand-edits generated files.
 # Matched on Write|Edit|NotebookEdit and on Bash (destructive commands touching
-# .claude/ only).
+# .claude/ or .agents/ only). Antigravity runs this same script through
+# .claude/scripts/agy/hook-adapter.mjs.
 #
 # DEPENDENCY-FREE ON PURPOSE: an earlier version parsed JSON with `jq` and
 # normalized paths with `python3`; neither exists on this machine, so with
@@ -76,8 +80,8 @@ unlock="$root_fs/.claude/.unlock"
 # --- Bash: only police destructive commands that target .claude/ ---
 if [[ "$tool_name" == "Bash" ]]; then
   cmd=$(json_str command)
-  if echo "$cmd" | grep -qE '(^|[[:space:];&|])(rm|mv|sed[[:space:]]+-i|perl[[:space:]]+-p?i|tee)[^|;&]*\.claude/' \
-     || echo "$cmd" | grep -qE '>>?[[:space:]]*[^[:space:]]*\.claude/'; then
+  if echo "$cmd" | grep -qE '(^|[[:space:];&|])(rm|mv|sed[[:space:]]+-i|perl[[:space:]]+-p?i|tee)[^|;&]*\.(claude|agents)/' \
+     || echo "$cmd" | grep -qE '>>?[[:space:]]*[^[:space:]]*\.(claude|agents)/'; then
     if echo "$cmd" | grep -q '\.claude/\.unlock'; then
       deny "sap-dev-rule.md: the agent must never create or touch .claude/.unlock — only the user may, manually."
     fi
@@ -121,6 +125,10 @@ case "$fp_n" in
     fi
     [[ -f "$unlock" ]] && exit 0
     deny "sap-dev-rule.md: .claude/ (rules/skills/hooks/settings) is locked. If the user explicitly asked for this change, ask them to create .claude/.unlock first (and remove it when done)."
+    ;;
+  "$root_n/.agents/"*|"$root_n/.agents")
+    [[ -f "$unlock" ]] && exit 0
+    deny "sap-dev-rule.md: .agents/ is GENERATED from .claude/ by .claude/scripts/agy-build.ps1 and locked like .claude/. Change the source under .claude/ instead (needs .claude/.unlock), then rebuild."
     ;;
   "$root_n/"*)
     # Inside the workspace but outside .claude/: block NEW file creation outside

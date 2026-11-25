@@ -1,0 +1,15 @@
+{
+  "sap-workspace-guards": {
+    "SessionStart": [
+      { "type": "command", "command": "node ../.claude/scripts/agy/hook-adapter.mjs session", "timeout": 30 }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|write_to_file|create_file|edit_file|delete_file|replace_file_content|multi_replace_file_content|edit_notebook|run_command|call_mcp_tool|mcp_.*",
+        "hooks": [
+          { "type": "command", "command": "node ../.claude/scripts/agy/hook-adapter.mjs pre-tool", "timeout": 30 }
+        ]
+      }
+    ]
+  }
+}

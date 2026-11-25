@@ -19,6 +19,13 @@ scratch/
 .env
 .env.local
 
+# Antigravity adapter (.agents/ is generated from .claude/ and committed) — except
+# device-local parts: MCP config (secrets), Claude memory snapshot, hook probe log
+.agents/plugins/*/mcp_config.json
+.agents/memory/
+.agents/rules/90-claude-memory.md
+.agents/.hook-probe.log
+
 # Python bytecode cache
 __pycache__/
 *.pyc

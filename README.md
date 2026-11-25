@@ -144,7 +144,29 @@ Each workflow is a phase-gated protocol: input validation gate (grill-me on gaps
 Prompt rules can be ignored; hooks can't. `pre-cud-guard.sh` fires on every call to any connected SAP MCP server matching `mcp__sap_<project>_dev__*` and blocks: non-Z/Y object CUD, object CUD without TR+Package, and any agent-driven create/delete/modify of a Transport Request itself. It's heuristic (regex over the tool payload) — tighten the field lookups once you've inspected one real call. `workspace-write-guard.sh` fires on `Write|Edit|NotebookEdit|Bash` and blocks: any change inside `.claude/` unless the **user** has manually created the sentinel `.claude/.unlock` (the agent is permanently blocked from creating that sentinel itself), and creation of new files outside `projects/<project>/<standard-subfolder>/` — where the project directory must already exist (created via `/sap-project-init`) and the subfolder is one of the 6 standard ones (a project's own `project.md` is also allowed; editing existing files stays allowed). Hooks enforce "did this happen" — the rule file still governs "was it done well".
 
 ### 5. Subagent Team (`.claude/agents/`)
-Workflows dispatch isolated subagents via `[Agent: y]` instead of doing every analytical step in the main session: **Team Consultant** (business/FS analysis — `consultant-lead` for judgment-heavy translation, `consultant-executor` for mechanical pre-processing), **Team Dev**, **Team Tester** — each split **Lead** (opus, judgment) / **Executor** (sonnet, template-driven). The Manager (this session) is the only one holding SAP CUD authority; every subagent only drafts/analyzes and writes to the active project's `projects/<project>/scratchpads/` (exact path passed in the dispatch prompt), never calling an SAP object-mutation tool, and never marking a ledger row DONE — the Manager reads their output file from disk before trusting it. `consultant-lead` additionally runs the Process-Domain Skill Check described above during FS-analytic Phase 1.
+Workflows dispatch isolated subagents via `[Agent: y]` instead of doing every analytical step in the main session: **Team Consultant** (business/FS analysis — `consultant-lead` for judgment-heavy translation, `consultant-executor` for mechanical pre-processing), **Team Dev**, **Team Tester** — each split **Lead** (opus, judgment) / **Executor** (sonnet, template-driven). The Manager (this session) is the only one holding SAP CUD authority; every subagent only drafts/analyzes and writes to the active project's `projects/<project>/scratchpads/` (exact path passed in the dispatch prompt), never calling an SAP object-mutation tool, and never marking a ledger row DONE — the Manager reads their output file from disk before trusting it. `consultant-lead` additionally runs the Process-Domain Skill Check described above during FS-analytic Phase 1. `consultant-lead` / `consultant-executor` declare no `tools` list, so they inherit the dispatching session's tools — including whichever SAP MCP servers that session has (no server name is hardcoded).
+
+### 6. Antigravity adapter (`.agents/`, generated)
+The same knowledge also runs in **Google Antigravity**. `.claude/` stays the only place anything is edited; `.claude/scripts/agy-build.ps1` derives `.agents/` from it (`.agents/` is locked like `.claude/` — never hand-edit it):
+
+| Claude Code (source) | Antigravity (generated) |
+|---|---|
+| `CLAUDE.md`, `.claude/rules/sap-dev-rule.md` | `.agents/rules/00-workspace.md`, `01-sap-dev-rule.md` (`trigger: always_on`) |
+| Claude-specific mechanics (`[Skill:]`, `[Agent:]`, `ToolSearch`, MCP ids) | `.agents/rules/02-antigravity-adapter.md` (vocabulary map, from `.claude/scripts/agy/rule-addendum.md`) |
+| `.claude/skills/` (57) | read **in place** via `.agents/skills.json` — no copy, never stale |
+| `.claude/commands/*.md` (15) | `.agents/skills/<name>/SKILL.md` — slash-invocable (`/sap-…`) |
+| `.claude/agents/*.md` (6) | `.agents/agents/<name>.md` custom subagents (tool/model map: `.claude/scripts/agy/agent-map.json`) |
+| `.claude/hooks/*.sh` | `.agents/hooks.json` → `.claude/scripts/agy/hook-adapter.mjs` runs the **same** guard scripts |
+| `.mcp.json` | `.agents/plugins/sap-workspace-mcp/` (its `mcp_config.json` is gitignored: secrets) |
+| Claude auto-memory (this device) | `.agents/rules/90-claude-memory.md` + `.agents/memory/` (read-only snapshot, gitignored) |
+
+```powershell
+# rebuild after ANY change to CLAUDE.md, the rule, commands, agents or scripts/agy/* (skills need no rebuild)
+powershell -ExecutionPolicy Bypass -File .claude/scripts/agy-build.ps1
+# verify only (exit 1 if stale) — Antigravity's SessionStart hook also warns when stale
+powershell -ExecutionPolicy Bypass -File .claude/scripts/agy-build.ps1 -Check
+```
+Hand-over between the two tools is file-based only (ledger / `/sap-handoff` → `/sap-resume`); don't build the same project in both at once. The adapter's guard verdict for allowed calls is `ask` (Antigravity has no "no opinion" verdict; `allow` would skip your consent on SAP CUD). Tool names it guards are logged (names + argument keys only) to `.agents/.hook-probe.log`.
 
 ---
 

@@ -1,0 +1,4 @@
+{
+  "name": "sap-workspace-mcp",
+  "description": "MCP servers of this workspace, generated from .mcp.json by .claude/scripts/agy-build.ps1"
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Mapping used by agy-build.ps1 to generate .agents/agents/*.md from .claude/agents/*.md. Tier = suffix of the agent name (-lead / -executor). model null = frontmatter omits model (subagent inherits the parent's model). Set model to an exact value Antigravity accepts (tier alias flash_lite|flash|pro, or a model ID) once confirmed.",
+  "tiers": {
+    "lead":     { "model": null, "requested": "neon extra" },
+    "executor": { "model": null, "requested": "neon medium" }
+  },
+  "toolMap": {
+    "Read": ["read_file"],
+    "Grep": ["read_file"],
+    "Glob": ["read_file"],
+    "Edit": ["edit_file"],
+    "MultiEdit": ["edit_file"],
+    "Write": ["write_file"],
+    "Bash": ["run_command", "manage_task"],
+    "WebSearch": ["search_web"],
+    "WebFetch": ["search_web"]
+  },
+  "defaultToolsWhenUnrestricted": ["read_file", "edit_file", "write_file", "run_command", "manage_task", "search_web"]
+}
