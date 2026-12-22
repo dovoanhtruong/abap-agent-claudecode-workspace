@@ -2,12 +2,12 @@
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-native-7A5AF8)
 ![SAP](https://img.shields.io/badge/SAP-ABAP%20Cloud%20%C2%B7%20Clean%20Core-0FAAFF)
-![Skills](https://img.shields.io/badge/skills-57-2EA44F)
+![Skills](https://img.shields.io/badge/skills-58-2EA44F)
 ![Workflows](https://img.shields.io/badge/workflows-11-E8590C)
 ![Subagents](https://img.shields.io/badge/subagents-6-8957E5)
 ![Guardrails](https://img.shields.io/badge/guardrails-hook--enforced-CF222E)
 
-Pair-programming workspace for developing on **SAP BTP ABAP Environment** and **S/4HANA Cloud (Clean Core)** with Claude Code. It turns Claude into a governed SAP developer: 57 domain skills auto-activate by description (39 ABAP Cloud engineering skills + 18 SAP Public Cloud business-process skills across O2C/Supply Chain/Manufacturing/Production/Finance/Project System), 11 slash-command workflows drive FS-to-deployed-code pipelines (plus a micro-workflow for single-prompt tasks, a project-init command, a `shortcut:` debt-ledger command, and handoff/resume/sync commands for multi-device work), a 3-team/2-layer subagent pool (Consultant/Dev/Tester × Lead/Executor) handles isolated analysis and drafting, an always-loaded rule file enforces Clean Core discipline, and `PreToolUse` hooks hard-block the riskiest operations in code — not just in prompt text. All documents are managed **per project**: every input/output lives under `projects/<customer>-<workstream>/` with a standard subfolder set and a `project.md` metadata file — `projects/` itself is a separate git repo, junction-linked per device.
+Pair-programming workspace for developing on **SAP BTP ABAP Environment** and **S/4HANA Cloud (Clean Core)** with Claude Code. It turns Claude into a governed SAP developer: 58 domain skills auto-activate by description (40 ABAP Cloud engineering skills + 18 SAP Public Cloud business-process skills across O2C/Supply Chain/Manufacturing/Production/Finance/Project System), 11 slash-command workflows drive FS-to-deployed-code pipelines (plus a micro-workflow for single-prompt tasks, a project-init command, a `shortcut:` debt-ledger command, and handoff/resume/sync commands for multi-device work), a 3-team/2-layer subagent pool (Consultant/Dev/Tester × Lead/Executor) handles isolated analysis and drafting, an always-loaded rule file enforces Clean Core discipline, and `PreToolUse` hooks hard-block the riskiest operations in code — not just in prompt text. All documents are managed **per project**: every input/output lives under `projects/<customer>-<workstream>/` with a standard subfolder set and a `project.md` metadata file — `projects/` itself is a separate git repo, junction-linked per device.
 
 > Sibling to `abap_antigravity_workspace` — same governance and domain knowledge, re-plumbed for Claude Code's native mechanics (Skill auto-discovery, slash commands, `CLAUDE.md` imports).
 
@@ -21,7 +21,7 @@ flowchart LR
         CM["CLAUDE.md (hub)"] --> RULE["sap-dev-rule.md<br/>§1-§14 strict rules"]
     end
     subgraph ONDEMAND["Loaded on demand"]
-        SK["57 skills<br/>.claude/skills/*"] --> REF["references/*<br/>templates, sources & deep-dive docs"]
+        SK["58 skills<br/>.claude/skills/*"] --> REF["references/*<br/>templates, sources & deep-dive docs"]
         WF["11 workflows<br/>.claude/commands/*"]
         AG["6 subagents<br/>.claude/agents/*<br/>Consultant/Dev/Tester × Lead/Executor"]
     end
@@ -78,7 +78,7 @@ abap-agent-claudecode-workspace/
 ├── .claude/
 │   ├── rules/
 │   │   └── sap-dev-rule.md         # 🛡️ 14 strict rules (Clean Core, Custom Only, TR, evidence, subagents, language, self-modification)
-│   ├── skills/                     # 📚 57 skills, FLAT — auto-discovered & matched by description (catalog below)
+│   ├── skills/                     # 📚 58 skills, FLAT — auto-discovered & matched by description (catalog below)
 │   │   └── <name>/SKILL.md          #    + references/ subfolders for heavy templates (loaded only when needed)
 │   ├── agents/                     # 🤖 6 subagents — Team Consultant/Dev/Tester × Lead (opus)/Executor (sonnet)
 │   │   └── <team>-<layer>.md        #    dispatched by workflows via [Agent: y]; Manager keeps sole SAP CUD authority
@@ -105,7 +105,7 @@ abap-agent-claudecode-workspace/
 
 ---
 
-## 📚 Skill Catalog (57, by category)
+## 📚 Skill Catalog (58, by category)
 
 **🔎 FS Analysis / Consultant (8)** — `fs-data-model-extractor` (data model from FS: extract / design new Z-tables / trace lineage) · `fs-fiori-ui-elements-mapper` (FS layouts → Fiori Elements annotations + toolbar buttons) · `fs-logic-behavior-translator` (business rules → CDS vs Virtual Element vs Behavior Pool; status machine, numbering) · `fs-integration-api-analyzer` (FS integration specs → API design + payload mapping) · `fs-vision-extractor` (transcribe mockups/flowcharts/screenshots embedded in FS) · `document-markdown-converter` (binary FS → Markdown via MarkItDown) · `find-released-cds-view` (map a business field to its released Clean-Core CDS view) · `cds-data-model-analysis` (keys/foreign keys/cardinality/join-tree design + fan-out risk analysis across I_* views and Z-tables — the design step before CDS authoring).
 
@@ -119,7 +119,7 @@ abap-agent-claudecode-workspace/
 
 **🧱 ABAP Cloud Foundations (10)** — `abap` (abaplint + Clean ABAP review, merged) · `abap-cloud` (3-tier model, language restrictions, released-API discovery) · `abap-cloud-migration` (classic → cloud code adaptation, wrapper pattern) · `atc-cloudification` (ATC cloud-readiness check variants) · `modern-abap-syntax` (VALUE/COND/REDUCE enforcement) · `abap-sql-amdp` (advanced SQL, AMDP, CDS table functions) · `abap-unit-testing` (test classes, test doubles, CDS/OSQL/RAP BO test environments) · `oo-design-patterns` (when-is-which-GoF-pattern-warranted decision table) · `released-abap-classes` (released class lookup by use case) · `abap-generative-ai` (ABAP AI SDK / ISLM completion API).
 
-**⚙️ RAP & Services (9)** — `rap` (BDEF, EML, handlers/savers, draft, save sequence) · `rap-query-provider` (IF_RAP_QUERY_PROVIDER for custom entities; the "Query not fully covered" fix) · `rap-business-events` (event definition, binding, Event Mesh) · `cds-view-entities` (RAP composition-tree modeling: root/child/projection views, admin fields, association vs composition) · `cds-analytical-views` (general/analytical CDS authoring: expressions, aggregates, input parameters, joins, table entities, UI/value-help annotations — no RAP involved) · `odata` (service definition/binding, consumption, troubleshooting) · `badi-enhancement` (new BAdI framework, released BAdIs in Cloud) · `z-api-fwk` (custom Z_API_FWK integration framework: inbound handler classes + `x-api-id` dispatcher, config-driven `execute_api` outbound, config/log data model — used by `/sap-dev-api-inbound` · `/sap-dev-api-outbound`) · `z-excel-fwk` (custom Excel export-from-template framework: `printExcel` static RAP action + camelCase JSON sheets payload, the `${...}` template tag grammar, openpyxl template generation & linting, zero-config Fiori wiring in BAS — library dependency + custom action `press`, optional `zExcelExport` manifest overrides, legacy `ExcelConfig.js`).
+**⚙️ RAP & Services (10)** — `rap` (BDEF, EML, handlers/savers, draft, save sequence) · `rap-query-provider` (IF_RAP_QUERY_PROVIDER for custom entities; the "Query not fully covered" fix) · `rap-business-events` (event definition, binding, Event Mesh) · `cds-view-entities` (RAP composition-tree modeling: root/child/projection views, admin fields, association vs composition) · `cds-analytical-views` (general/analytical CDS authoring: expressions, aggregates, input parameters, joins, table entities, UI/value-help annotations — no RAP involved) · `odata` (service definition/binding, consumption, troubleshooting) · `badi-enhancement` (new BAdI framework, released BAdIs in Cloud) · `z-api-fwk` (custom Z_API_FWK integration framework: inbound handler classes + `x-api-id` dispatcher, config-driven `execute_api` outbound, config/log data model — used by `/sap-dev-api-inbound` · `/sap-dev-api-outbound`) · `z-api-async` (generic async inbound-API engine Z_API_ASYNC on top of Z_API_FWK: synchronous validation → 202 QUEUED → dispatcher/APJ job per request → `ZIF_API_ASYNC_PROCESSOR` batches with `save_progress` → one result push + GET status API; chunk table `ZTB_API_ASYNC_I`, job recovery/timeout, error codes, new-API checklist and stuck-request debugging) · `z-excel-fwk` (custom Excel export-from-template framework: `printExcel` static RAP action + camelCase JSON sheets payload, the `${...}` template tag grammar, openpyxl template generation & linting, zero-config Fiori wiring in BAS — library dependency + custom action `press`, optional `zExcelExport` manifest overrides, legacy `ExcelConfig.js`).
 
 **🔐 Platform & Security (4)** — `authorization-iam` (AUTHORITY-CHECK, DCL, RAP auth handlers, IAM apps/catalogs/roles) · `btp-abap-environment` (provisioning, ADT connectivity, communication management) · `btp-diagram-generator` (BTP solution diagrams as draw.io files) · `sap-fiori-apps-reference` (Fiori Launchpad URL generation, offline AppList fallback).
 
@@ -132,7 +132,7 @@ abap-agent-claudecode-workspace/
 ## 🛠️ Core Components & How They Work
 
 ### 1. Skill Auto-Discovery (`.claude/skills/`)
-Claude Code scans `.claude/skills/<name>/SKILL.md` and matches each skill's `description` frontmatter against your request — no manual router. Skills keep their body lean and push heavy templates (BDEF/handler skeletons, syntax guides, walkthroughs) into `references/` files that load only when actually writing that object — the same progressive-disclosure pattern across all 57. The 18 `sap-process-*` skills take this one layer further: a lean `SKILL.md` (process grounding, always safe to auto-load) + an on-demand `references/deep-dive.md` (functional-consulting depth) that only the agent that judges it necessary reads — kept separate specifically so every FS analysis doesn't pay for depth it doesn't need.
+Claude Code scans `.claude/skills/<name>/SKILL.md` and matches each skill's `description` frontmatter against your request — no manual router. Skills keep their body lean and push heavy templates (BDEF/handler skeletons, syntax guides, walkthroughs) into `references/` files that load only when actually writing that object — the same progressive-disclosure pattern across all 58. The 18 `sap-process-*` skills take this one layer further: a lean `SKILL.md` (process grounding, always safe to auto-load) + an on-demand `references/deep-dive.md` (functional-consulting depth) that only the agent that judges it necessary reads — kept separate specifically so every FS analysis doesn't pay for depth it doesn't need.
 
 ### 2. Always-On Rules (`CLAUDE.md` → `.claude/rules/sap-dev-rule.md`)
 `CLAUDE.md` `@imports` the rule file, so it's unconditionally in context every turn. The 14 sections cover: DEV-only assumption, consent + Z/Y-only + TR/Package discipline, CDS-read/EML-write standards, per-project `projects/<project>/`-only outputs (active-project resolution + `project.md` context), activation-guard gates after every object mutation, Iron Laws (no improvising beyond the TS), Red Flags, evidence-based reporting ("Activated ≠ Correct"), MCP tool verification, token efficiency, evidence floor for user verification, subagent policy, language policy (chat VN · code EN), and self-modification rules (`.claude/` locked behind user-created `.unlock`).
@@ -147,24 +147,26 @@ Prompt rules can be ignored; hooks can't. `pre-cud-guard.sh` fires on every call
 Workflows dispatch isolated subagents via `[Agent: y]` instead of doing every analytical step in the main session: **Team Consultant** (business/FS analysis — `consultant-lead` for judgment-heavy translation, `consultant-executor` for mechanical pre-processing), **Team Dev**, **Team Tester** — each split **Lead** (opus, judgment) / **Executor** (sonnet, template-driven). The Manager (this session) is the only one holding SAP CUD authority; every subagent only drafts/analyzes and writes to the active project's `projects/<project>/scratchpads/` (exact path passed in the dispatch prompt), never calling an SAP object-mutation tool, and never marking a ledger row DONE — the Manager reads their output file from disk before trusting it. `consultant-lead` additionally runs the Process-Domain Skill Check described above during FS-analytic Phase 1. `consultant-lead` / `consultant-executor` declare no `tools` list, so they inherit the dispatching session's tools — including whichever SAP MCP servers that session has (no server name is hardcoded).
 
 ### 6. Antigravity adapter (`.agents/`, generated)
-The same knowledge also runs in **Google Antigravity**. `.claude/` stays the only place anything is edited; `.claude/scripts/agy-build.ps1` derives `.agents/` from it (`.agents/` is locked like `.claude/` — never hand-edit it):
+The same knowledge also runs in **Google Antigravity**. `.claude/` stays the only place anything is edited; `.claude/scripts/agy-build.mjs` (cross-platform Node.js; `.claude/scripts/agy-build.ps1` wraps it on Windows) derives `.agents/` from it (`.agents/` is locked like `.claude/` — never hand-edit it):
 
 | Claude Code (source) | Antigravity (generated) |
 |---|---|
 | `CLAUDE.md`, `.claude/rules/sap-dev-rule.md` | `.agents/rules/00-workspace.md`, `01-sap-dev-rule.md` (`trigger: always_on`) |
 | Claude-specific mechanics (`[Skill:]`, `[Agent:]`, `ToolSearch`, MCP ids) | `.agents/rules/02-antigravity-adapter.md` (vocabulary map, from `.claude/scripts/agy/rule-addendum.md`) |
-| `.claude/skills/` (57) | read **in place** via `.agents/skills.json` — no copy, never stale |
+| `.claude/skills/` (58) | read **in place** via `.agents/skills.json` — no copy, never stale |
 | `.claude/commands/*.md` (15) | `.agents/skills/<name>/SKILL.md` — slash-invocable (`/sap-…`) |
 | `.claude/agents/*.md` (6) | `.agents/agents/<name>.md` custom subagents (tool/model map: `.claude/scripts/agy/agent-map.json`) |
 | `.claude/hooks/*.sh` | `.agents/hooks.json` → `.claude/scripts/agy/hook-adapter.mjs` runs the **same** guard scripts |
 | `.mcp.json` | `.agents/plugins/sap-workspace-mcp/` (its `mcp_config.json` is gitignored: secrets) |
 | Claude auto-memory (this device) | `.agents/rules/90-claude-memory.md` + `.agents/memory/` (read-only snapshot, gitignored) |
 
-```powershell
-# rebuild after ANY change to CLAUDE.md, the rule, commands, agents or scripts/agy/* (skills need no rebuild)
-powershell -ExecutionPolicy Bypass -File .claude/scripts/agy-build.ps1
+```bash
+# rebuild after ANY change to CLAUDE.md, the rule, commands, agents, .mcp.json, or scripts/agy/* (skills need no rebuild)
+node .claude/scripts/agy-build.mjs
 # verify only (exit 1 if stale) — Antigravity's SessionStart hook also warns when stale
-powershell -ExecutionPolicy Bypass -File .claude/scripts/agy-build.ps1 -Check
+node .claude/scripts/agy-build.mjs --check
+# Windows PowerShell wrapper (delegates to agy-build.mjs):
+# powershell -ExecutionPolicy Bypass -File .claude/scripts/agy-build.ps1 [-Check]
 ```
 Hand-over between the two tools is file-based only (ledger / `/sap-handoff` → `/sap-resume`); don't build the same project in both at once. The adapter's guard verdict for allowed calls is `ask` (Antigravity has no "no opinion" verdict; `allow` would skip your consent on SAP CUD). Tool names it guards are logged (names + argument keys only) to `.agents/.hook-probe.log`.
 

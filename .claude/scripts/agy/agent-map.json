@@ -1,13 +1,13 @@
 {
-  "_comment": "Mapping used by agy-build.ps1 to generate .agents/agents/*.md from .claude/agents/*.md. Tier = suffix of the agent name (-lead / -executor). model null = frontmatter omits model (subagent inherits the parent's model). Set model to an exact value Antigravity accepts (tier alias flash_lite|flash|pro, or a model ID) once confirmed.",
+  "_comment": "Mapping used by agy-build.mjs to generate .agents/agents/*.md from .claude/agents/*.md. Tier = suffix of the agent name (-lead / -executor). model null = omit model from Antigravity agent frontmatter (per Antigravity migration spec, agents inherit parent model or receive Model tier at invoke_subagent time). Consultant agents omit tools in Claude Code so they receive defaultToolsWhenUnrestricted including MCP tools; Dev/Tester agents get run_command for Grep/Glob/abaplint without MCP access.",
   "tiers": {
     "lead":     { "model": null, "requested": "neon extra" },
     "executor": { "model": null, "requested": "neon medium" }
   },
   "toolMap": {
     "Read": ["read_file"],
-    "Grep": ["read_file"],
-    "Glob": ["read_file"],
+    "Grep": ["read_file", "run_command"],
+    "Glob": ["read_file", "run_command"],
     "Edit": ["edit_file"],
     "MultiEdit": ["edit_file"],
     "Write": ["write_file"],
@@ -15,5 +15,15 @@
     "WebSearch": ["search_web"],
     "WebFetch": ["search_web"]
   },
-  "defaultToolsWhenUnrestricted": ["read_file", "edit_file", "write_file", "run_command", "manage_task", "search_web"]
+  "defaultToolsWhenUnrestricted": [
+    "read_file",
+    "edit_file",
+    "write_file",
+    "run_command",
+    "manage_task",
+    "search_web",
+    "call_mcp_tool",
+    "list_resources",
+    "read_resource"
+  ]
 }

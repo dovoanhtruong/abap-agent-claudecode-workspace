@@ -24,11 +24,21 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "mcp__(sap|abap)_[a-z0-9_]+_dev__.*",
+        "matcher": "mcp__(sap|abap)_[a-z0-9_]+__.*",
         "hooks": [
           {
             "type": "command",
             "command": "./.claude/hooks/pre-cud-guard.sh",
+            "timeout": 5000
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|Read|Grep",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.claude/hooks/sap-bypass-guard.sh",
             "timeout": 5000
           }
         ]

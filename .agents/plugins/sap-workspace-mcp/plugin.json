@@ -1,4 +1,6 @@
 {
   "name": "sap-workspace-mcp",
-  "description": "MCP servers of this workspace, generated from .mcp.json by .claude/scripts/agy-build.ps1"
+  "displayName": "SAP Workspace MCP",
+  "version": "1.0.0",
+  "description": "MCP servers of this workspace, generated from .mcp.json by .claude/scripts/agy-build.mjs"
 }

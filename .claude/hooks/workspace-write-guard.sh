@@ -77,16 +77,20 @@ root_fs="${root//\\//}"            # filesystem-usable form (for -f/-d tests)
 root_n=$(norm_path "$root")        # comparison form
 unlock="$root_fs/.claude/.unlock"
 
-# --- Bash: only police destructive commands that target .claude/ ---
+# --- Bash: only police destructive commands that target .claude/ or .agents/ ---
 if [[ "$tool_name" == "Bash" ]]; then
   cmd=$(json_str command)
-  if echo "$cmd" | grep -qE '(^|[[:space:];&|])(rm|mv|sed[[:space:]]+-i|perl[[:space:]]+-p?i|tee)[^|;&]*\.(claude|agents)/' \
+  # Always block the agent from creating, touching, removing, or modifying .claude/.unlock.
+  if echo "$cmd" | grep -qE '(^|[[:space:];&|])(touch|rm|mv|cp|ln|chmod|dd|install|tee|sed[[:space:]]+-i|perl[[:space:]]+-p?i)[^|;&]*\.claude/\.unlock' \
+     || echo "$cmd" | grep -qE '(^|[[:space:];&|])(python[0-9.]*[[:space:]]+-c|node[[:space:]]+(-e|--eval)|ruby[[:space:]]+-e|php[[:space:]]+-r)[^|;&]*\.claude/\.unlock' \
+     || echo "$cmd" | grep -qE '>>?[[:space:]]*[^[:space:]]*\.claude/\.unlock'; then
+    deny "sap-dev-rule.md: the agent must never create or touch .claude/.unlock — only the user may, manually."
+  fi
+  if echo "$cmd" | grep -qE '(^|[[:space:];&|])(touch|rm|mv|cp|ln|chmod|dd|install|mkdir|sed[[:space:]]+-i|perl[[:space:]]+-p?i|tee)[^|;&]*\.(claude|agents)/' \
+     || echo "$cmd" | grep -qE '(^|[[:space:];&|])(python[0-9.]*[[:space:]]+-c|node[[:space:]]+(-e|--eval)|ruby[[:space:]]+-e|php[[:space:]]+-r)[^|;&]*\.(claude|agents)/' \
      || echo "$cmd" | grep -qE '>>?[[:space:]]*[^[:space:]]*\.(claude|agents)/'; then
-    if echo "$cmd" | grep -q '\.claude/\.unlock'; then
-      deny "sap-dev-rule.md: the agent must never create or touch .claude/.unlock — only the user may, manually."
-    fi
     [[ -f "$unlock" ]] && exit 0
-    deny "sap-dev-rule.md: .claude/ is locked. If the user explicitly asked for this change, ask them to create the sentinel file .claude/.unlock first (and remove it afterwards)."
+    deny "sap-dev-rule.md: .claude/ and .agents/ are locked. If the user explicitly asked for this change, ask them to create the sentinel file .claude/.unlock first (and remove it afterwards)."
   fi
   exit 0
 fi
@@ -128,7 +132,7 @@ case "$fp_n" in
     ;;
   "$root_n/.agents/"*|"$root_n/.agents")
     [[ -f "$unlock" ]] && exit 0
-    deny "sap-dev-rule.md: .agents/ is GENERATED from .claude/ by .claude/scripts/agy-build.ps1 and locked like .claude/. Change the source under .claude/ instead (needs .claude/.unlock), then rebuild."
+    deny "sap-dev-rule.md: .agents/ is GENERATED from .claude/ by .claude/scripts/agy-build.mjs and locked like .claude/. Change the source under .claude/ instead (needs .claude/.unlock), then rebuild."
     ;;
   "$root_n/"*)
     # Inside the workspace but outside .claude/: block NEW file creation outside
