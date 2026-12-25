@@ -187,7 +187,7 @@ Engine rules (verified against source + unit tests `ltc_resolve_content_type`, `
 - Header merge order: caller headers, then ALL config `_I` rows, then — only when none of them is named `content-type` in **any letter case** and the resolved value is not empty — the resolved value as header `content-type`. A caller `content-type` / `Content-Type` header therefore still wins; sending one is no longer necessary. Before Oct 2026 only the exact lower-case spelling suppressed the config value.
 - The body goes out byte-for-byte ONLY via `is_dynamic_request_value-request_payload`. A string handed to `i_request_payload_data` is XCO-serialised when the resolved content type contains `json` (it becomes a quoted JSON string) and templated otherwise — never use it for a ready-made body.
 - `multipart/mixed` is not in the binary list → `set_text`. The response is always read with `get_text( )` and logged as-is (`format_json` only reformats payloads starting with `{` / `[`; 1 MB cap on the logged copy only).
-- Reference caller: `ZCL_BCTC_POSTING` (package `ZBCTC`, project bmw-zbctc) once built; the HEAD+POST-JSON sibling today is `ZCL_API_IB_BCTC->import_finplan` (static `application/json` row, no caller content type).
+- Reference caller: `ZCL_BCTC_POSTING` (package `ZBCTC`, project bmw-ps-zbctc) once built; the HEAD+POST-JSON sibling today is `ZCL_API_IB_BCTC->import_finplan` (static `application/json` row, no caller content type).
 
 ## Merge & precedence rules (engine behavior, verified)
 

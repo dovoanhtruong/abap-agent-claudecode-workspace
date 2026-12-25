@@ -1,0 +1,236 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - generic [ref=f4e4]:
+      - banner [ref=f4e7]:
+        - generic [ref=f4e8]:
+          - generic [ref=f4e9]:
+            - link "SAP Logo" [ref=f4e11] [cursor=pointer]:
+              - /url: https://sap.com
+            - link "Learning" [ref=f4e14] [cursor=pointer]:
+              - /url: /
+          - navigation "Main links" [ref=f4e16]:
+            - list "Main links" [ref=f4e18]:
+              - listitem [ref=f4e19]:
+                - button "Browse" [ref=f4e24] [cursor=pointer]:
+                  - generic "Browse" [ref=f4e25]
+              - listitem [ref=f4e27]:
+                - button "Get certified" [ref=f4e32] [cursor=pointer]:
+                  - generic "Get certified" [ref=f4e33]
+              - listitem [ref=f4e35]:
+                - button "My Learning" [ref=f4e40] [cursor=pointer]:
+                  - generic "My Learning" [ref=f4e41]
+              - listitem [ref=f4e43]:
+                - paragraph [ref=f4e46]:
+                  - link "Subscribe" [ref=f4e48] [cursor=pointer]:
+                    - /url: https://learning.sap.com/learninghub-subscriptions?url_id=text-nav-header
+            - button "Explore SAP" [ref=f4e53] [cursor=pointer]:
+              - generic "Explore SAP" [ref=f4e54]
+          - generic [ref=f4e56]:
+            - generic "Open search" [ref=f4e57] [cursor=pointer]:
+              - button "Open search" [ref=f4e58]:
+                - img "Open search" [ref=f4e59]
+            - link "Notifications" [ref=f4e66] [cursor=pointer]:
+              - /url: https://notify.sap.com/inbox/training
+              - img "icon-NotificationBell" [ref=f4e68]
+            - generic [ref=f4e75]:
+              - button "Profile" [ref=f4e76] [cursor=pointer]:
+                - img "user avatar" [ref=f4e78]
+              - generic: Log Out
+      - main [ref=f4e80]:
+        - generic [ref=f4e81]:
+          - navigation "Breadcrumb" [ref=f4e84]:
+            - list [ref=f4e85]:
+              - listitem [ref=f4e86]:
+                - link "Home" [ref=f4e88] [cursor=pointer]:
+                  - /url: /
+                - generic [ref=f4e91]: /
+              - listitem [ref=f4e92]:
+                - link "Browse" [ref=f4e94] [cursor=pointer]:
+                  - /url: https://learning.sap.com/browse
+                - generic [ref=f4e95]: /
+              - listitem [ref=f4e96]:
+                - link "Courses" [ref=f4e98] [cursor=pointer]:
+                  - /url: https://learning.sap.com/courses
+                - generic [ref=f4e99]: /
+              - listitem [ref=f4e100]:
+                - link "Introducing Joule Studio" [ref=f4e102] [cursor=pointer]:
+                  - /url: https://learning.sap.com/courses/introducing-joule-studio
+                - generic [ref=f4e103]: /
+              - listitem [ref=f4e104]:
+                - generic [ref=f4e105]:
+                  - link "What is the SAP Business AI Platform?" [disabled]
+          - generic [ref=f4e106]:
+            - generic [ref=f4e107]:
+              - button [expanded] [ref=f4e109] [cursor=pointer]
+              - tree "Course navigation" [ref=f4e113]:
+                - treeitem [expanded] [level=1] [ref=f4e114]:
+                  - 'generic "Big-Picture: SAP Business AI Platform" [ref=f4e115] [cursor=pointer]'
+                  - list [ref=f4e119]:
+                    - treeitem [level=2] [selected] [ref=f4e120]:
+                      - checkbox "What is the SAP Business AI Platform? completed" [checked] [ref=f4e121] [cursor=pointer]
+                      - link "What is the SAP Business AI Platform? 2 min" [ref=f4e122] [cursor=pointer]:
+                        - /url: /courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e
+                        - generic [ref=f4e123]: What is the SAP Business AI Platform?
+                        - generic [ref=f4e124]: 2 min
+                    - treeitem [level=2] [ref=f4e125]:
+                      - link "Quiz Completed" [ref=f4e126] [cursor=pointer]:
+                        - /url: /courses/introducing-joule-studio/big-picture-sap-business-ai-platform_ce7b69d4-5781-44f5-a3b2-b1296cef2491
+                        - generic [ref=f4e127]: Quiz
+                        - generic [ref=f4e128]: Completed
+                - treeitem "Joule Studio" [level=1] [ref=f4e130]
+                - treeitem "AI Agents in Joule Studio" [level=1] [ref=f4e135]
+                - treeitem "n8n Workflows in Joule Studio" [level=1] [ref=f4e140]
+                - generic [ref=f4e146]:
+                  - generic [ref=f4e151]:
+                    - paragraph [ref=f4e152]: Upgrade to AI-powered learning
+                    - generic [ref=f4e153]: Get tailored answers, tune into podcasts, and dive deeper with interactive study guides, mind maps, FAQs and more.
+                  - button "Subscribe to SAP Learning Hub" [ref=f4e155]
+            - generic [ref=f4e164]:
+              - heading "What is the SAP Business AI Platform?" [level=1] [ref=f4e165]
+              - generic [ref=f4e166]:
+                - generic [ref=f4e171]:
+                  - paragraph [ref=f4e172]: Objective
+                  - generic [ref=f4e173]: After completing this lesson, you will be able to describe the SAP Business AI Platform
+                - generic [ref=f4e174]:
+                  - heading "What is the SAP Business AI Platform" [level=2] [ref=f4e176]
+                  - generic [ref=f4e177]:
+                    - paragraph [ref=f4e178]: SAP Business AI is not just about generic large language models; it is about AI that understands your business. The SAP Business AI platform brings together deep process context, unified data, and enterprise-grade governance to ensure that AI solutions are reliable, compliant, and impactful.
+                    - generic [ref=f4e180]:
+                      - heading "The Three Pillars of the SAP Business AI Platform" [level=3] [ref=f4e182]
+                      - paragraph [ref=f4e183]: "The platform is built on three core pillars that enable organizations to move from AI experimentation to productive, large-scale deployment:"
+                      - list [ref=f4e184]:
+                        - listitem [ref=f4e185]:
+                          - paragraph [ref=f4e186]: "Creation: This pillar focuses on building and extending AI-powered applications. It includes tools like Joule Studio, which provides a unified environment for designing and developing AI agents and workflows, and the SAP Integration Suite for connecting AI across the enterprise."
+                        - listitem [ref=f4e187]:
+                          - paragraph [ref=f4e188]: "Context and Analysis: For AI to be effective in a business setting, it needs access to high-quality, relevant data. The platform uses a Business Data Fabric (powered by SAP Datasphere) to unify SAP and third-party data, providing the necessary context for AI models to reason accurately about business processes."
+                        - listitem [ref=f4e189]:
+                          - paragraph [ref=f4e190]: "Governance: Scaling AI requires robust control. SAP AI Core and SAP AI Launchpad provide the infrastructure to manage the AI lifecycle, ensuring security, transparency, and compliance with corporate and regulatory standards."
+                      - generic [ref=f4e192] [cursor=pointer]:
+                        - img "SAP Business AI Platform" [ref=f4e193]
+                        - button "Open Full Screen" [ref=f4e194]
+                    - generic [ref=f4e196]:
+                      - heading "A Foundation for Every AI Scenario" [level=3] [ref=f4e198]
+                      - paragraph [ref=f4e199]: Whether you are using AI embedded directly into SAP S/4HANA, SAP SuccessFactors, or other SAP applications, or you are building custom AI agents, the SAP Business AI platform ensures a consistent experience. It allows you to manage multiple LLMs (Large Language Models) and orchestrate complex AI workflows while maintaining a single source of truth for your business data.
+                    - generic [ref=f4e201]:
+                      - 'heading "Looking Ahead: Joule Studio" [level=3] [ref=f4e203]'
+                      - paragraph [ref=f4e204]: In the next lesson, we will take a closer look at Joule Studio, the primary environment within the platform where developers and business experts collaborate to create the next generation of AI agents.
+              - generic [ref=f4e206]:
+                - group "Was this lesson helpful?" [ref=f4e207]:
+                  - paragraph [ref=f4e208]: Was this lesson helpful?
+                  - generic [ref=f4e209]:
+                    - button "Yes" [ref=f4e210]
+                    - button "No" [ref=f4e218]
+                - link "Continue to quiz" [ref=f4e227] [cursor=pointer]:
+                  - /url: /courses/introducing-joule-studio/big-picture-sap-business-ai-platform_ce7b69d4-5781-44f5-a3b2-b1296cef2491
+      - contentinfo "Footer" [ref=f4e234]:
+        - generic [ref=f4e235]:
+          - generic [ref=f4e236]:
+            - link "SAP Learning" [ref=f4e238] [cursor=pointer]:
+              - /url: /
+              - text: Learning
+            - generic [ref=f4e240]:
+              - generic [ref=f4e241]:
+                - heading "Quick links" [level=2] [ref=f4e242]
+                - region "Quick links" [ref=f4e243]:
+                  - list "Quick links column" [ref=f4e244]:
+                    - listitem [ref=f4e245]:
+                      - generic [ref=f4e246]:
+                        - text: Download Catalog (
+                        - link "Download Catalog (CSV)" [ref=f4e247] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/csv
+                          - text: CSV
+                        - text: ","
+                        - link "Download Catalog (JSON)" [ref=f4e248] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/json
+                          - text: JSON
+                        - text: ","
+                        - link "Download Catalog (XLSX)" [ref=f4e249] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/xlsx
+                          - text: XLSX
+                        - text: ","
+                        - link "Download Catalog (XML)" [ref=f4e250] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/xml
+                          - text: XML
+                        - text: )
+                    - listitem [ref=f4e251]:
+                      - link "SAP Learning Hub" [ref=f4e252] [cursor=pointer]:
+                        - /url: https://www.sap.com/training-certification/learning-hub.html
+                    - listitem [ref=f4e253]:
+                      - link "SAP Training Shop" [ref=f4e254] [cursor=pointer]:
+                        - /url: https://training.sap.com
+                    - listitem [ref=f4e255]:
+                      - link "SAP Developer Center" [ref=f4e256] [cursor=pointer]:
+                        - /url: https://developers.sap.com/
+                    - listitem [ref=f4e257]:
+                      - link "SAP Community" [ref=f4e258] [cursor=pointer]:
+                        - /url: https://community.sap.com/
+                    - listitem [ref=f4e259]:
+                      - link "Newsletter" [ref=f4e260] [cursor=pointer]:
+                        - /url: https://www.sap.com/cmp/nl/sap-learning-hub-news/index.html?source=glo-lh-dotcom
+              - generic [ref=f4e261]:
+                - heading "Learning Support" [level=2] [ref=f4e262]
+                - region "Learning Support" [ref=f4e263]:
+                  - list "Learning Support column" [ref=f4e264]:
+                    - listitem [ref=f4e265]:
+                      - link "Get Support" [ref=f4e266] [cursor=pointer]:
+                        - /url: https://learning.sap.com/helpcenter
+                    - listitem [ref=f4e267]:
+                      - link "Share Feedback" [ref=f4e268] [cursor=pointer]:
+                        - /url: https://sapinsights.eu.qualtrics.com/jfe/form/SV_8H9jKmSs8akajD8
+                    - listitem [ref=f4e269]:
+                      - link "Release Notes" [ref=f4e270] [cursor=pointer]:
+                        - /url: https://learning.sap.com/release-notes
+              - generic [ref=f4e271]:
+                - heading "About SAP" [level=2] [ref=f4e272]
+                - region "About SAP" [ref=f4e273]:
+                  - list "About SAP column" [ref=f4e274]:
+                    - listitem [ref=f4e275]:
+                      - link "Company Information" [ref=f4e276] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/company.html
+                    - listitem [ref=f4e277]:
+                      - link "Copyright" [ref=f4e278] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/copyright.html
+                    - listitem [ref=f4e279]:
+                      - link "Trademark" [ref=f4e280] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/trademark.html
+                    - listitem [ref=f4e281]:
+                      - link "Worldwide Directory" [ref=f4e282] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/company/office-locations.html
+                    - listitem [ref=f4e283]:
+                      - link "Careers" [ref=f4e284] [cursor=pointer]:
+                        - /url: https://jobs.sap.com/
+                    - listitem [ref=f4e285]:
+                      - link "News and Press" [ref=f4e286] [cursor=pointer]:
+                        - /url: https://news.sap.com/
+              - generic [ref=f4e287]:
+                - heading "Site Information" [level=2] [ref=f4e288]
+                - region "Site Information" [ref=f4e289]:
+                  - list "Site Information column" [ref=f4e290]:
+                    - listitem [ref=f4e291]:
+                      - link "Privacy" [ref=f4e292] [cursor=pointer]:
+                        - /url: https://learning.sap.com/about/legal/privacy
+                    - listitem [ref=f4e293]:
+                      - link "Terms of Use" [ref=f4e294] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/terms-of-use.html
+                    - listitem [ref=f4e295]:
+                      - link "Legal Disclosure" [ref=f4e296] [cursor=pointer]:
+                        - /url: https://www.sap.com/corporate/en/legal/impressum.html
+                    - listitem [ref=f4e297]:
+                      - link "Do Not Share/Sell My Personal Information (US Learners Only)" [ref=f4e298] [cursor=pointer]:
+                        - /url: https://www.sap.com/registration/dnss.html
+                    - listitem [ref=f4e299]:
+                      - complementary "Open Cookie Preferences Modal" [ref=f4e300]:
+                        - link "Cookie Preferences button. To activate Press Enter." [ref=f4e301] [cursor=pointer]: Cookie Preferences
+          - generic [ref=f4e302]:
+            - link "SAP Facebook" [ref=f4e303] [cursor=pointer]:
+              - /url: https://www.facebook.com/SAP
+              - img "SAP Facebook" [ref=f4e304]
+            - link "SAP Youtube" [ref=f4e305] [cursor=pointer]:
+              - /url: https://www.youtube.com/SAPCommunities
+              - img "SAP Youtube" [ref=f4e306]
+            - link "SAP LinkedIn" [ref=f4e307] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/sap
+              - img "SAP LinkedIn" [ref=f4e308]
+          - button "Scroll to top" [ref=f4e310] [cursor=pointer]
+    - region "Notifications Alt+T"
+  - alert [ref=f4e314]

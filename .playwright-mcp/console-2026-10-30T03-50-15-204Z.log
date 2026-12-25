@@ -1,0 +1,10 @@
+[     368ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-xHTBx8Oo26bATaqBJm4EicM5AAmkwLg9hUAT9g9Vfqk=' 'strict-dynamic''. Either the 'unsafe-inline' keyword, a hash ('sha256-...'), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to event handlers, style attributes and javascript: navigations unless the 'unsafe-hashes' keyword is present. The action has been blocked. @ https://ntp.msn.com/edge/ntp?locale=en-US&title=New%20tab&dsp=1&sp=Bing&query=enterprise&feed_dis=peek&en_widget_reg=false&PC=U531:0
+[     368ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-xHTBx8Oo26bATaqBJm4EicM5AAmkwLg9hUAT9g9Vfqk=' 'self' 'report-sample' assets.msn.cn assets2.msn.cn assets.msn.com assets2.msn.com www.msn.com www.msn.cn c.s-microsoft.com/mscc/ geolocation.onetrust.com/cookieconsentpub/v1/geo/location https://*.clarity.ms platform.bing.com/geo/AutoSuggest/v1 www.bing.com/as/ www.bing.com/s/as/ www.bing.com/rewardsapp/widgetassets/ https://www.bing.com/rewards/ https://rewards.bing.com/ www.youtube.com js.monitor.azure.com business.bing.com/msb/'. Either the 'unsafe-inline' keyword, a hash ('sha256-...'), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to event handlers, style attributes and javascript: navigations unless the 'unsafe-hashes' keyword is present. The action has been blocked. @ https://ntp.msn.com/edge/ntp?locale=en-US&title=New%20tab&dsp=1&sp=Bing&query=enterprise&feed_dis=peek&en_widget_reg=false&PC=U531:0
+[    1285ms] InvalidStateError: Failed to execute 'showModal' on 'HTMLDialogElement': The element is not in a Document.
+    at edge://settings/chunk-UH3Y63X6.js:1:992
+    at gi (edge://settings/chunk-TRLHVXOD.js:1:123)
+    at Ve (edge://settings/chunk-TRLHVXOD.js:1:240)
+
+Source modules:
+    edge://settings/chunk-UH3Y63X6.js dedfa9a2f85862e78dcbafb4fe1915d266a48e090d802966bc89d8c6f18df6b2
+    edge://settings/chunk-TRLHVXOD.js 44fef2416ab0594b4e697b8d4a80f9c40d68d8677433cee5a0b158e1e78a9b4a

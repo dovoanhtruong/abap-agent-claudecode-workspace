@@ -7,7 +7,7 @@
 ![Subagents](https://img.shields.io/badge/subagents-6-8957E5)
 ![Guardrails](https://img.shields.io/badge/guardrails-hook--enforced-CF222E)
 
-Pair-programming workspace for developing on **SAP BTP ABAP Environment** and **S/4HANA Cloud (Clean Core)** with Claude Code. It turns Claude into a governed SAP developer: 58 domain skills auto-activate by description (40 ABAP Cloud engineering skills + 18 SAP Public Cloud business-process skills across O2C/Supply Chain/Manufacturing/Production/Finance/Project System), 11 slash-command workflows drive FS-to-deployed-code pipelines (plus a micro-workflow for single-prompt tasks, a project-init command, a `shortcut:` debt-ledger command, and handoff/resume/sync commands for multi-device work), a 3-team/2-layer subagent pool (Consultant/Dev/Tester × Lead/Executor) handles isolated analysis and drafting, an always-loaded rule file enforces Clean Core discipline, and `PreToolUse` hooks hard-block the riskiest operations in code — not just in prompt text. All documents are managed **per project**: every input/output lives under `projects/<customer>-<workstream>/` with a standard subfolder set and a `project.md` metadata file — `projects/` itself is a separate git repo, junction-linked per device.
+Pair-programming workspace for developing on **SAP BTP ABAP Environment** and **S/4HANA Cloud (Clean Core)** with Claude Code. It turns Claude into a governed SAP developer: 58 domain skills auto-activate by description (40 ABAP Cloud engineering skills + 18 SAP Public Cloud business-process skills across O2C/Supply Chain/Manufacturing/Production/Finance/Project System), 11 slash-command workflows drive FS-to-deployed-code pipelines (plus a micro-workflow for single-prompt tasks, a project-init command, a `shortcut:` debt-ledger command, and handoff/resume/sync commands for multi-device work), a 3-team/2-layer subagent pool (Consultant/Dev/Tester × Lead/Executor) handles isolated analysis and drafting, an always-loaded rule file enforces Clean Core discipline, and `PreToolUse` hooks hard-block the riskiest operations in code — not just in prompt text. All documents are managed **per project**: every input/output lives under `projects/<customer>-<module>-<workstream>/` with a standard subfolder set and a `project.md` metadata file — `projects/` itself is a separate git repo, junction-linked per device.
 
 > Sibling to `abap_antigravity_workspace` — same governance and domain knowledge, re-plumbed for Claude Code's native mechanics (Skill auto-discovery, slash commands, `CLAUDE.md` imports).
 
@@ -91,7 +91,7 @@ abap-agent-claudecode-workspace/
 │   ├── settings.json               # Hook wiring
 │   └── commands/                   # ⚙️ 11 workflows + project-init/debt/handoff/resume/sync as slash commands (see Quick Start)
 ├── projects/ ⇢ <store>             # 📦 JUNCTION (per device) → separate projects git repo outside the workspace; ignored by the workspace repo
-│   └── <customer>-<workstream>/     # e.g. bmw-zbom, nfg-zsd09 — created ONLY via /sap-project-init
+│   └── <customer>-<module>-<workstream>/  # e.g. bmw-mfg-zbom, nfg-sd-zsd09 — created ONLY via /sap-project-init
 │       ├── project.md               # Project metadata: SAP system/MCP tool, default package, current TR, ## Current state snapshot, object status
 │       ├── fs_docs/                 # Input Functional Specification (FS) documents
 │       ├── technical_specifications/ # Technical Specifications (TS_*.md)
@@ -196,8 +196,8 @@ macOS / Linux equivalent: `git clone <url> ~/claude-projects && ln -s ~/claude-p
 Sessions are per-device and are **not** synced — state crosses devices through files:
 
 ```bash
-/sap-handoff bmw-zbom    # end of work: handoff file + "## Current state" in project.md + commit/push projects repo
-/sap-resume bmw-zbom     # new session (any device): pull + read project.md & latest handoff + confirm next step
+/sap-handoff bmw-mfg-zbom    # end of work: handoff file + "## Current state" in project.md + commit/push projects repo
+/sap-resume bmw-mfg-zbom     # new session (any device): pull + read project.md & latest handoff + confirm next step
 /sap-sync                # just commit + pull --rebase + push the projects repo
 ```
 
@@ -205,7 +205,7 @@ A `SessionStart` hook warns when `projects/` is unlinked or the projects repo is
 
 ### The 11 workflows
 
-**Step zero — one project per `<customer>-<workstream>` (everything else writes into it):**
+**Step zero — one project per `<customer>-<module>-<workstream>` (everything else writes into it):**
 
 ```bash
 # Create the project skeleton + project.md (system/package/TR metadata, all TBD-able)
@@ -258,7 +258,7 @@ A `SessionStart` hook warns when `projects/` is unlinked or the projects repo is
 
 # Collect every `" shortcut: <limit>; upgrade when <trigger>` comment (SAP package + drafts)
 # into projects/<p>/system_analysis/debt-ledger.md — read-only on SAP
-/sap-debt bmw-zbom
+/sap-debt bmw-mfg-zbom
 ```
 
 Bare prompts (no slash command) get the same routing via rule §15 — every SAP-domain answer must open with a `Skills: [...]` declaration line naming what was consulted.

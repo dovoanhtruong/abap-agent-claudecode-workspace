@@ -28,7 +28,7 @@ Rebuild working context for ONE project at the start of a session. Sessions are 
 
 Read the handoff; if it has a Ledger Pointer, read that ledger and take its DONE / IN PROGRESS rows as the source of truth.
 
-**Step 4 — Retitle the session** (rule §4): `mcp__ccd_session_mgmt__set_session_title` → `<project>_<purpose>`, purpose = short kebab-case of the handoff's Next step (e.g. `bmw-zbom_resume-bdef-validation`).
+**Step 4 — Retitle the session** (rule §4): `mcp__claude-vscode__renameSession` (or `mcp__ccd_session_mgmt__set_session_title` where that is the tool available) → `<project>`, the project directory name verbatim, no suffix (e.g. `bmw-mfg-zbom`).
 
 **Step 5 — Report + confirm** ([Skill: caveman]): phase, done, next step, blockers, current TR / package / SAP system from `project.md` (flag TBD or possibly expired TR per §2). Ask the user to confirm the next step before doing anything — then continue inside the matching workflow (`/sap-dev-*`, `/sap-task`) so its gates still apply.
 

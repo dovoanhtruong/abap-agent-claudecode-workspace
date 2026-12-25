@@ -1,0 +1,352 @@
+- generic [ref=f12e1]:
+  - generic:
+    - status
+    - status
+    - alertdialog "Error You have entered inconsistent or invalid data in one or more fields. Fix the errors before continuing the search." [ref=f12e419]:
+      - banner:
+        - generic [ref=f12e422]:
+          - generic [aria-hidden] [ref=f12e423]: 
+          - heading "Error" [level=1] [ref=f12e424]
+      - generic [ref=f12e425]: You have entered inconsistent or invalid data in one or more fields. Fix the errors before continuing the search.
+      - contentinfo [ref=f12e429]:
+        - button "Close" [active] [ref=f12e432] [cursor=pointer]
+    - text:  Value "D.26.907" does not exist.
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f12e8]:
+    - complementary "System Information Bar - Customizing H9S/100" [ref=f12e10]:
+      - complementary [ref=f12e11]:
+        - generic [ref=f12e12]:
+          - generic [aria-hidden] [ref=f12e13]: 
+          - generic [ref=f12e14]: Customizing
+          - generic [ref=f12e17]: H9S/100
+    - banner "Shell Bar" [ref=f12e25]:
+      - generic [ref=f12e308]:
+        - generic:
+          - button "Open Menu" [ref=f12e310] [cursor=pointer]
+          - button "Back" [ref=f12e315] [cursor=pointer]
+      - link "S/4HANA Cloud" [ref=f12e319] [cursor=pointer]:
+        - /url: "#Shell-home"
+      - generic [ref=f12e32]:
+        - group "Additional Info" [ref=f12e33]:
+          - generic [ref=f12e403] [cursor=pointer]:
+            - heading "Báo cáo lắp đặt theo tuần/ tháng" [level=1]
+            - button "Báo cáo lắp đặt theo tuần/ tháng" [ref=f12e404]:
+              - generic [aria-hidden] [ref=f12e407]: 
+        - search [ref=f12e326]:
+          - generic [ref=f12e327]:
+            - generic [ref=f12e328] [cursor=pointer]:
+              - generic "Select Scope" [ref=f12e329]:
+                - combobox "Select Scope" [ref=f12e330]: All
+              - generic: All
+              - generic: Apps
+              - generic: Activity Types
+              - generic: Activity Types duplicate CD$ALL~ESH_U_ACTIVITY_T1~
+              - generic: Banks
+              - generic: Batches duplicate CD$ALL~ESH_U_BATCH1~
+              - generic: Batches duplicate CD$ALL~ESH_U_BATCH_PLNT~
+              - generic: Billing Documents
+              - generic: Billing Document Requests
+              - generic: Budget Documents
+              - generic: Budget Document Items
+              - generic: Budget Periods
+              - generic: Business Partners
+              - generic: CDS Views
+              - generic: Central Purchase Contracts
+              - generic: Centrally Managed Purchase Orders
+              - generic: Centrally Managed Supplier Confirmations
+              - generic: Centrally Processed Purchase Requisitions
+              - generic: Certificate Receipts
+              - generic: Change Numbers
+              - generic: ChangeRecords
+              - generic: Classification Characteristics
+              - generic: Classification Classes
+              - generic: Compliance View of Products
+              - generic: Compliance View of Raw Materials
+              - generic: Condition Contracts
+              - generic: Confirm Production of JIT Calls
+              - generic: Contract Account Partners
+              - generic: Contract Accounting Correspondences
+              - generic: Contract Accounting Document Business Partner Items
+              - generic: Contract Accounting Payment Lots
+              - generic: Contract Accounting Payment Lot Items
+              - generic: Contract Partners
+              - generic: Cost Centers duplicate CD$ALL~ESH_U_CSTCNTRV2~
+              - generic: Cost Center Groups
+              - generic: Cost Centers duplicate CD$ALL~ESH_U_COST_CENTE1~
+              - generic: Cost Rate
+              - generic: Credit Memo Requests
+              - generic: CSN Entities
+              - generic: CSN Entities with feature flag duplicate CD$ALL~CSNEXPCDSDEFFT~
+              - generic: CSN Entities with feature flag duplicate CD$ALL~CSNEXPOSURECDSDEFAUL~
+              - generic: CSN Entities with no feature flag duplicate CD$ALL~CSNEXPCDSDEFNFT~
+              - generic: CSN Entities with no feature flag duplicate CD$ALL~CSNEXPOSURECDSDEFAU1~
+              - generic: CSN Entities ExFT
+              - generic: CSN Entities ExNFT
+              - generic: Customers
+              - generic: Customer Materials
+              - generic: Customer Projects
+              - generic: Customer Returns
+              - generic: Customer Returns Deliveries
+              - generic: Customer Settlement
+              - generic: Customer Settlement Lists
+              - generic: Debit Memo Requests
+              - generic: Defects
+              - generic: Document Info Records
+              - generic: Document Info Record Attachments
+              - generic: Earmarked Fund Document by FM Account Assignments
+              - generic: Earmarked Funds Documents
+              - generic: Earmarked Funds Document by CO Account Assignments
+              - generic: Employees
+              - generic: Enterprise Projects
+              - generic: Equipment
+              - generic: Evaluation Questionnaires
+              - generic: Evaluation Responses
+              - generic: Evaluation Scorecards
+              - generic: Expense Settlement duplicate CD$ALL~ESH_S_EXPNSETTLMT~
+              - generic: Expense Settlement duplicate CD$ALL~ESH_U_EXPNSETLMT~
+              - generic: Fixed Asset
+              - generic: Fixed Assets New Master Data
+              - generic: Freight Cost Allocation Documents
+              - generic: Functional Areas
+              - generic: Functional Locations
+              - generic: Funds
+              - generic: GL Account
+              - generic: Grants
+              - generic: House Bank Accounts
+              - generic: House Banks
+              - generic: In-House Repairs
+              - generic: Inbound Deliveries
+              - generic: Inspection Lots
+              - generic: Inspection Methods
+              - generic: Inspection Operations
+              - generic: Inspection Points for Equipment
+              - generic: Inspection Points for Functional Location
+              - generic: Inspection Points for Sample
+              - generic: Inspection Points for Shop Floor Item
+              - generic: Inspection Points Freely-Defined
+              - generic: Internal Projects
+              - generic: Invoice Lists
+              - generic: Joint Operating Agreement
+              - generic: Joint Ventures
+              - generic: Journal Entry
+              - generic: Just-In Time Calls
+              - generic: Just-In Time Customer Master Data
+              - generic: Just-In Time Delivery Confirmations
+              - generic: Just-In Time Delivery Sequence Groups
+              - generic: Just-In Time Package Specifications
+              - generic: Just-In Time Supply Controls
+              - generic: Legal Contexts
+              - generic: Legal Transactions
+              - generic: Maintenance Items
+              - generic: Maintenance Notifications
+              - generic: Maintenance Orders
+              - generic: Maintenance Order Confirmations
+              - generic: Maintenance Plans
+              - generic: Maintenance Planning Schedules
+              - generic: Manage Material Serial Numbers
+              - generic: Master Inspection Characteristics
+              - generic: Material BOM
+              - generic: Material Documents
+              - generic: Measurement Documents
+              - generic: Measuring Points and Counters
+              - generic: Object Links
+              - generic: Outbound Deliveries
+              - generic: Payment Advices
+              - generic: Payment Batches
+              - generic: Personnel Settlement Documents
+              - generic: Physical Inventory
+              - generic: Planned Orders
+              - generic: Preliminary Billing Documents
+              - generic: Process Orders
+              - generic: Process Order Header Confirmations
+              - generic: Process Order Operations
+              - generic: Procurement-Related Activities
+              - generic: Products
+              - generic: Production Orders
+              - generic: Production Order Header Confirmations
+              - generic: Production Routings
+              - generic: Profit Centers
+              - generic: Projects
+              - generic: Purchase Contracts
+              - generic: Purchase Orders
+              - generic: Purchase Requisition Items
+              - generic: Purchasing Categories
+              - generic: Purchasing Info Records
+              - generic: Quality Notifications
+              - generic: Quality Notification Activities
+              - generic: Quality Notification Items
+              - generic: Quality Notification Tasks
+              - generic: Quality Tasks
+              - generic: Real Estate Contracts
+              - generic: Release to Production Sequenced Just-In Time calls
+              - generic: Release To Production Summarized Just-In Time Calls
+              - generic: Requests for Quotations
+              - generic: Reservation Documents
+              - generic: Resources
+              - generic: Sales Contracts
+              - generic: Sales Inquiries
+              - generic: Sales Orders
+              - generic: Sales Orders Without Charge
+              - generic: Sales Quotations
+              - generic: Sales Scheduling Agreement
+              - generic: Scheduling Agreement
+              - generic: Sequenced Just-In Time calls for Outbound Deliveries
+              - generic: Service Confirmations
+              - generic: Service Contracts
+              - generic: Service Entry Sheets
+              - generic: Service Orders
+              - generic: Service Quotations
+              - generic: Settlement Documents
+              - generic: Settlement Document Lists duplicate CD$ALL~ESH_S_SETTLMTDOCLIST~
+              - generic: Settlement Document Lists duplicate CD$ALL~ESH_U_STLMTDCLST~
+              - generic: Sites
+              - generic: Solution Orders
+              - generic: Sponsored Classes
+              - generic: Sponsored Programs
+              - generic: Statistical Key Figures
+              - generic: Stock Availability Analysis for Just-In Time Calls
+              - generic: Storage Bins
+              - generic: Storage Bins (Deprecated)
+              - generic: Summarized Just-In Time calls for Outbound Deliveries
+              - generic: Suppliers
+              - generic: Supplier Billing Documents duplicate CD$ALL~ESH_S_SUPLRBILLGDOC~
+              - generic: Supplier Billing Documents duplicate CD$ALL~ESH_U_SPLRBLGDOC~
+              - generic: Supplier Invoices
+              - generic: Supplier Quotations
+              - generic: Supplier Settlement
+              - generic: Supplier Settlement Lists
+              - generic: Teams
+              - generic: Warehouse Products
+              - generic: Warehouse Products (Deprecated)
+              - generic: Warranty Claims
+              - generic: Work Centers
+              - generic: Worker
+            - searchbox "Search Field" [ref=f12e336]
+            - generic [ref=f12e337] [cursor=pointer]
+        - button "0 Notifications" [ref=f12e341] [cursor=pointer]
+        - button "Built-In Support" [ref=f12e348] [cursor=pointer]
+        - button "Help" [ref=f12e355] [cursor=pointer]
+        - button [ref=f12e36] [cursor=pointer]:
+          - img "Avatar TDVAT" [ref=f12e40]
+    - generic [ref=f12e44]:
+      - text:       
+      - main "Content" [ref=f12e50]:
+        - article [ref=f12e59]:
+          - generic "List Report Header" [ref=f12e60]:
+            - generic [ref=f12e61]:
+              - button "Standard" [expanded]
+              - generic [ref=f12e63]:
+                - generic [ref=f12e68]:
+                  - heading "Standard" [level=2] [ref=f12e70]
+                  - generic [ref=f12e409]: "*"
+                  - button "Modified view Standard." [ref=f12e411] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f12e74]: 
+                - button "Share (Ctrl+Shift+S)" [ref=f12e79] [cursor=pointer]:
+                  - generic [ref=f12e80]:
+                    - generic [aria-hidden] [ref=f12e81]: 
+                    - text: 
+          - generic [ref=f12e82]:
+            - region "Expanded header" [ref=f12e84]:
+              - generic [ref=f12e90]:
+                - generic [ref=f12e91]:
+                  - generic [ref=f12e93]:
+                    - generic [ref=f12e94]: Company Code / Công ty
+                    - generic [aria-hidden] [ref=f12e95]: :*
+                  - generic [ref=f12e98]:
+                    - textbox "Company Code / Công ty" [ref=f12e99]: V000
+                    - button "Show Value Help" [ref=f12e101] [cursor=pointer]: 
+                - generic [ref=f12e102]:
+                  - generic [ref=f12e104]:
+                    - generic [ref=f12e105]: Project / Mã dự án
+                    - generic [aria-hidden] [ref=f12e106]: :*
+                  - generic [ref=f12e108]:
+                    - generic [ref=f12e109]:
+                      - textbox "Project / Mã dự án" [invalid] [ref=f12e110]: D.26.907D.26.907
+                      - button "Show Value Help" [ref=f12e112] [cursor=pointer]: 
+                    - generic: Value "D.26.907D.26.907" does not exist.
+                - generic [ref=f12e113]:
+                  - generic [ref=f12e115]:
+                    - generic [ref=f12e116]: WBS Element / Khu vực (WBS cấp 2)
+                    - generic [aria-hidden] [ref=f12e117]: :*
+                  - generic [ref=f12e120]:
+                    - listbox "Tokenizer" [ref=f12e414]:
+                      - option "D.26.907-01.01" [ref=f12e415]:
+                        - generic [aria-hidden] [ref=f12e416] [cursor=pointer]: 
+                    - textbox "WBS Element / Khu vực (WBS cấp 2)" [ref=f12e121]
+                    - button "Show Value Help" [ref=f12e123] [cursor=pointer]: 
+                - generic [ref=f12e124]:
+                  - generic [ref=f12e126]:
+                    - generic [ref=f12e127]: Product / Dòng sản phẩm
+                    - generic [aria-hidden] [ref=f12e128]: ":"
+                  - generic [ref=f12e131]:
+                    - textbox "Product / Dòng sản phẩm" [ref=f12e132]
+                    - button "Show Value Help" [ref=f12e134] [cursor=pointer]: 
+                - generic [ref=f12e135]:
+                  - generic [ref=f12e137]:
+                    - generic [ref=f12e138]: Period Type / Kỳ xem
+                    - generic [aria-hidden] [ref=f12e139]: :*
+                  - generic [ref=f12e142]:
+                    - combobox "Period Type / Kỳ xem" [ref=f12e143]: W
+                    - button "Show Value Help" [ref=f12e145] [cursor=pointer]: 
+                - generic [ref=f12e146]:
+                  - generic [ref=f12e148]:
+                    - generic [ref=f12e149]: Year / Năm
+                    - generic [aria-hidden] [ref=f12e150]: ":"
+                  - generic [ref=f12e153]:
+                    - textbox "Year / Năm" [ref=f12e154]: "2026"
+                    - button "Show Value Help" [ref=f12e156] [cursor=pointer]: 
+                - generic [ref=f12e157]:
+                  - generic [ref=f12e159]:
+                    - generic [ref=f12e160]: Week / Tuần
+                    - generic [aria-hidden] [ref=f12e161]: ":"
+                  - generic [ref=f12e164]:
+                    - textbox "Week / Tuần" [ref=f12e165]
+                    - button "Show Value Help" [ref=f12e167] [cursor=pointer]: 
+                - generic [ref=f12e168]:
+                  - generic [ref=f12e170]:
+                    - generic [ref=f12e171]: Month / Tháng
+                    - generic [aria-hidden] [ref=f12e172]: ":"
+                  - generic [ref=f12e175]:
+                    - textbox "Month / Tháng" [ref=f12e176]
+                    - button "Show Value Help" [ref=f12e178] [cursor=pointer]: 
+                - generic [ref=f12e179]:
+                  - button "Go" [ref=f12e180] [cursor=pointer]
+                  - button "Adapt Filters (4)" [ref=f12e418] [cursor=pointer]
+              - button "Collapse Header" [ref=f12e186] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f12e188]: 
+            - generic [ref=f12e192]:
+              - generic:
+                - toolbar "Báo cáo lắp đặt theo tuần/ tháng" [ref=f12e196]:
+                  - heading "Báo cáo lắp đặt theo tuần/ tháng" [level=3] [ref=f12e198]
+                  - button "Copy to Clipboard" [disabled] [ref=f12e362]:
+                    - generic [aria-hidden] [ref=f12e364]: 
+                  - button "Settings" [ref=f12e200] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f12e202]: 
+                  - group "Export Table Split Button Press Enter to trigger action and Arrow Down to open menu" [disabled] [ref=f12e204]:
+                    - generic [ref=f12e205]:
+                      - button "excel-attachment" [disabled] [ref=f12e206]:
+                        - generic [aria-hidden] [ref=f12e208]: 
+                      - button "Open Menu" [disabled] [ref=f12e209]:
+                        - generic [aria-hidden] [ref=f12e211]: 
+                - grid "Báo cáo lắp đặt theo tuần/ tháng" [ref=f12e213]:
+                  - row [ref=f12e217]:
+                    - columnheader "Mã dự án" [ref=f12e218] [cursor=pointer]
+                    - columnheader "Khu vực (Ban chỉ huy)" [ref=f12e226] [cursor=pointer]
+                    - columnheader "Kỳ xem" [ref=f12e234] [cursor=pointer]
+                    - columnheader "Số ngày nghiệm thu" [ref=f12e242] [cursor=pointer]
+                    - columnheader "Ngày chạy báo cáo" [ref=f12e250] [cursor=pointer]
+                    - columnheader "Row Actions" [ref=f12e258]
+                  - gridcell "Let's get some results Start by providing your search or filter criteria." [ref=f12e365]:
+                    - figure [ref=f12e263]:
+                      - generic [ref=f12e366]:
+                        - img "BeforeSearch" [ref=f12e367]
+                        - generic [ref=f12e264]:
+                          - heading "Let's get some results" [level=4] [ref=f12e265]
+                          - generic [ref=f12e266]: Start by providing your search or filter criteria.
+  - generic: . . . . . . . .
+  - generic:
+    - region "Notification"
+  - generic "before iframe"
+  - generic "after iframe"

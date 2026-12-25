@@ -1,0 +1,297 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e4]:
+      - banner [ref=f2e7]:
+        - generic [ref=f2e8]:
+          - generic [ref=f2e9]:
+            - link "SAP Logo" [ref=f2e11] [cursor=pointer]:
+              - /url: https://sap.com
+            - link "Learning" [ref=f2e14] [cursor=pointer]:
+              - /url: /
+          - navigation "Main links" [ref=f2e16]:
+            - list "Main links" [ref=f2e18]:
+              - listitem [ref=f2e19]:
+                - button "Browse" [ref=f2e24] [cursor=pointer]:
+                  - generic "Browse" [ref=f2e25]
+              - listitem [ref=f2e27]:
+                - button "Get certified" [ref=f2e32] [cursor=pointer]:
+                  - generic "Get certified" [ref=f2e33]
+              - listitem [ref=f2e35]:
+                - button "My Learning" [ref=f2e40] [cursor=pointer]:
+                  - generic "My Learning" [ref=f2e41]
+              - listitem [ref=f2e43]:
+                - paragraph [ref=f2e46]:
+                  - link "Subscribe" [ref=f2e48] [cursor=pointer]:
+                    - /url: https://learning.sap.com/learninghub-subscriptions?url_id=text-nav-header
+            - button "Explore SAP" [ref=f2e53] [cursor=pointer]:
+              - generic "Explore SAP" [ref=f2e54]
+          - generic [ref=f2e56]:
+            - generic "Open search" [ref=f2e57] [cursor=pointer]:
+              - button "Open search" [ref=f2e58]:
+                - img "Open search" [ref=f2e59]
+            - button "Profile" [ref=f2e66] [cursor=pointer]:
+              - img "icon-Avatar" [ref=f2e67]
+      - main [ref=f2e72]:
+        - generic [ref=f2e73]:
+          - navigation "Breadcrumb" [ref=f2e76]:
+            - list [ref=f2e77]:
+              - listitem [ref=f2e78]:
+                - link "Home" [ref=f2e80] [cursor=pointer]:
+                  - /url: /
+                - generic [ref=f2e83]: /
+              - listitem [ref=f2e84]:
+                - link "Browse" [ref=f2e86] [cursor=pointer]:
+                  - /url: https://learning.sap.com/browse
+                - generic [ref=f2e87]: /
+              - listitem [ref=f2e88]:
+                - link "Courses" [ref=f2e90] [cursor=pointer]:
+                  - /url: https://learning.sap.com/courses
+                - generic [ref=f2e91]: /
+              - listitem [ref=f2e92]:
+                - link "Introducing Joule Studio" [ref=f2e94] [cursor=pointer]:
+                  - /url: https://learning.sap.com/courses/introducing-joule-studio
+                - generic [ref=f2e95]: /
+              - listitem [ref=f2e96]:
+                - generic [ref=f2e97]:
+                  - link "Creating n8n Workflows in Joule Studio" [disabled]
+          - generic [ref=f2e98]:
+            - generic [ref=f2e99]:
+              - button [expanded] [ref=f2e101] [cursor=pointer]
+              - tree "Course navigation" [ref=f2e105]:
+                - 'treeitem "Big-Picture: SAP Business AI Platform" [level=1] [ref=f2e106]'
+                - treeitem "Joule Studio" [level=1] [ref=f2e111]
+                - treeitem "AI Agents in Joule Studio" [level=1] [ref=f2e116]
+                - treeitem [expanded] [level=1] [ref=f2e121]:
+                  - generic "n8n Workflows in Joule Studio" [ref=f2e122] [cursor=pointer]
+                  - list [ref=f2e126]:
+                    - treeitem [level=2] [selected] [ref=f2e127]:
+                      - link "Creating n8n Workflows in Joule Studio 4 min" [ref=f2e128] [cursor=pointer]:
+                        - /url: /courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0
+                        - generic [ref=f2e129]: Creating n8n Workflows in Joule Studio
+                        - generic [ref=f2e130]: 4 min
+                    - treeitem [level=2] [ref=f2e131]:
+                      - link "Quiz" [ref=f2e132] [cursor=pointer]:
+                        - /url: /courses/introducing-joule-studio/n8n-workflows-in-joule-studio_d5fb0b67-ae5d-45fb-b6cb-95d9d79009aa
+                - generic [ref=f2e135]:
+                  - generic [ref=f2e140]:
+                    - paragraph [ref=f2e141]: Upskill faster with AI-powered assistance
+                    - generic [ref=f2e142]: Get tailored answers, tune into podcasts, and dive deeper with interactive study guides, mind maps, FAQs and more.
+                  - link "Log in to check access" [ref=f2e144] [cursor=pointer]:
+                    - /url: https://learning.sap.com/courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0?userlogin=true
+            - generic [ref=f2e153]:
+              - heading "Creating n8n Workflows in Joule Studio" [level=1] [ref=f2e154]
+              - generic [ref=f2e155]:
+                - generic [ref=f2e160]:
+                  - paragraph [ref=f2e161]: Objective
+                  - generic [ref=f2e162]: After completing this lesson, you will be able to creating n8n Workflows in Joule Studio
+                - generic [ref=f2e163]:
+                  - heading "Create an n8n Workflow in Joule Studio" [level=2] [ref=f2e165]
+                  - generic [ref=f2e166]:
+                    - generic [ref=f2e168]:
+                      - heading "Introduction to n8n Workflows in Joule Studio" [level=3] [ref=f2e170]
+                      - paragraph [ref=f2e171]: Joule Studio provides a powerful environment for building agentic workflows that orchestrate SAP and third-party agents and automations. By leveraging n8n, a low-code workflow automation tool integrated into Joule Studio, you can create complex sequences that connect disparate systems, process data, and trigger actions based on specific business logic.
+                      - paragraph [ref=f2e172]: The development process in Joule Studio follows a structured lifecycle managed through the Idea Board, ensuring that every workflow is grounded in a clear business intent and meets defined requirements before deployment.
+                    - generic [ref=f2e174]:
+                      - heading "Initiating the Workflow Creation" [level=3] [ref=f2e176]
+                      - paragraph [ref=f2e177]: To start building, navigate to the Joule Studio home screen. You are presented with several creation options, including Agent, n8n Workflow, Application, and Agent Extension.
+                      - generic [ref=f2e179] [cursor=pointer]:
+                        - img "Developing in Joule Studio" [ref=f2e180]
+                        - button "Open Full Screen" [ref=f2e181]
+                      - paragraph [ref=f2e182]: "Select Create on the n8n Workflow tile. This opens a configuration dialog where you define the foundation of your workflow:"
+                      - list [ref=f2e183]:
+                        - listitem [ref=f2e184]: "Solution: Choose an existing solution or create a new one to group related assets."
+                        - listitem [ref=f2e185]:
+                          - text: "Name: Provide a descriptive name for your workflow (for example,"
+                          - strong [ref=f2e186]: First Workflow
+                          - text: ).
+                        - listitem [ref=f2e187]:
+                          - text: "Intent Statement: Describe in natural language what the workflow should achieve. For instance, you might specify that the workflow should connect to"
+                          - strong [ref=f2e188]: SAP S/4HANA Private Cloud
+                          - text: to pull new purchase orders and route them to
+                          - strong [ref=f2e189]: SAP Task Center
+                          - text: for approval.
+                      - generic [ref=f2e191] [cursor=pointer]:
+                        - img "Create n8n Workflow Dialog" [ref=f2e192]
+                        - button "Open Full Screen" [ref=f2e193]
+                      - generic [ref=f2e201]:
+                        - paragraph [ref=f2e202]: Hint
+                        - generic [ref=f2e203]: Enabling Quick Create allows you to skip manual intent refinement and move directly into the building phase, which is ideal for straightforward automations.
+                    - generic [ref=f2e206]:
+                      - 'heading "The Idea Board: From Intent to Requirement" [level=3] [ref=f2e208]'
+                      - paragraph [ref=f2e209]: "Once you click Create, Joule Studio opens the Idea Board. This interface guides you through the following stages:"
+                      - list [ref=f2e210]:
+                        - listitem [ref=f2e211]: "Intent: The AI analyzes your statement to generate a formal intent document, outlining the problem statement, goals, and business context."
+                        - listitem [ref=f2e212]: "Requirement: Based on the intent, the system generates a Product Requirements Document (PRD). This document details the value proposition, business needs, and specific objectives, such as automating the ingestion of purchase orders via an OData API."
+                      - generic [ref=f2e214] [cursor=pointer]:
+                        - img "Generating Intent" [ref=f2e215]
+                        - button "Open Full Screen" [ref=f2e216]
+                      - generic [ref=f2e218] [cursor=pointer]:
+                        - img "Product Requirements Document (PRD)" [ref=f2e219]
+                        - button "Open Full Screen" [ref=f2e220]
+                      - generic [ref=f2e222] [cursor=pointer]:
+                        - img "Specification" [ref=f2e223]
+                        - button "Open Full Screen" [ref=f2e224]
+                    - generic [ref=f2e226]:
+                      - heading "Specification and Solution Design" [level=3] [ref=f2e228]
+                      - paragraph [ref=f2e229]: After the requirements are finalized, the process moves to the Specification stage. Here, the technical details are mapped out, including asset directories and implementation steps. Joule Studio automatically prepares the environment, downloading necessary API specifications and setting up the solution structure.
+                      - paragraph [ref=f2e230]: "In the Solution stage, you configure the core components of your agentic workflow:"
+                      - list [ref=f2e231]:
+                        - listitem [ref=f2e232]: "System Prompt: Define the role and behavior of the AI agent (for example, a Purchase Order assistant)."
+                        - listitem [ref=f2e233]:
+                          - text: "LLM Configuration: Select the Large Language Model (such as"
+                          - strong [ref=f2e234]: Claude 3.5 Sonnet
+                          - text: ) and adjust parameters like creativity (temperature).
+                    - generic [ref=f2e236]:
+                      - heading "Designing the n8n Workflow Canvas" [level=3] [ref=f2e238]
+                      - paragraph [ref=f2e239]:
+                        - text: The heart of the implementation is the n8n canvas. Here, you visually construct the workflow by connecting nodes. Each node represents a specific action, such as a webhook trigger, an AI classification step, a data transformation, or an integration with SAP systems like
+                        - strong [ref=f2e240]: SAP Task Center
+                        - text: .
+                      - generic [ref=f2e242] [cursor=pointer]:
+                        - img "n8n Workflow Canvas" [ref=f2e243]
+                        - button "Open Full Screen" [ref=f2e244]
+                      - paragraph [ref=f2e245]: The canvas allows for complex branching logic, error handling, and the orchestration of multiple tools and skills, providing a seamless flow from data ingestion to final action.
+                    - generic [ref=f2e247]:
+                      - heading "Testing and Deployment" [level=3] [ref=f2e249]
+                      - paragraph [ref=f2e250]: Before going live, the workflow must pass through the Testing phase. Joule Studio runs automated tests to verify the structure, server availability, and agent logic. You can review the test results and coverage scores to ensure reliability.
+                      - generic [ref=f2e252] [cursor=pointer]:
+                        - img "Testing the Workflow" [ref=f2e253]
+                        - button "Open Full Screen" [ref=f2e254]
+                      - paragraph [ref=f2e255]: Finally, in the Deployment stage, you select the target environment (for example, Development) and deploy the solution. Joule Studio handles the packaging and deployment process, making your agentic workflow ready for use.
+                      - generic [ref=f2e257] [cursor=pointer]:
+                        - img "Deploying the Workflow" [ref=f2e258]
+                        - button "Open Full Screen" [ref=f2e259]
+                    - generic [ref=f2e261]:
+                      - heading "Summary" [level=3] [ref=f2e263]
+                      - list [ref=f2e264]:
+                        - listitem [ref=f2e265]: Joule Studio uses the Idea Board to manage the end-to-end lifecycle of n8n workflows.
+                        - listitem [ref=f2e266]: Workflows begin with a natural language intent statement that is transformed into formal requirements and specifications.
+                        - listitem [ref=f2e267]: The n8n integration provides a low-code canvas for orchestrating complex business logic and SAP integrations.
+                        - listitem [ref=f2e268]: Integrated testing and deployment tools ensure that workflows are robust and easily moved to production environments.
+              - generic [ref=f2e270]:
+                - generic [ref=f2e271]:
+                  - paragraph [ref=f2e272]: Log in or create a free account.
+                  - generic [ref=f2e273]: Track your progress, save content and access your certifications — all in one place.
+                - generic [ref=f2e274]:
+                  - button "Register" [ref=f2e275]
+                  - button "Log in" [ref=f2e280]
+              - generic [ref=f2e286]:
+                - group "Was this lesson helpful?" [ref=f2e287]:
+                  - paragraph [ref=f2e288]: Was this lesson helpful?
+                  - generic [ref=f2e289]:
+                    - button "Yes" [ref=f2e290]
+                    - button "No" [ref=f2e298]
+                - link "Continue to quiz" [ref=f2e307] [cursor=pointer]:
+                  - /url: /courses/introducing-joule-studio/n8n-workflows-in-joule-studio_d5fb0b67-ae5d-45fb-b6cb-95d9d79009aa
+      - contentinfo "Footer" [ref=f2e314]:
+        - generic [ref=f2e315]:
+          - generic [ref=f2e316]:
+            - link "SAP Learning" [ref=f2e318] [cursor=pointer]:
+              - /url: /
+              - text: Learning
+            - generic [ref=f2e320]:
+              - generic [ref=f2e321]:
+                - heading "Quick links" [level=2] [ref=f2e322]
+                - region "Quick links" [ref=f2e323]:
+                  - list "Quick links column" [ref=f2e324]:
+                    - listitem [ref=f2e325]:
+                      - generic [ref=f2e326]:
+                        - text: Download Catalog (
+                        - link "Download Catalog (CSV)" [ref=f2e327] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/csv
+                          - text: CSV
+                        - text: ","
+                        - link "Download Catalog (JSON)" [ref=f2e328] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/json
+                          - text: JSON
+                        - text: ","
+                        - link "Download Catalog (XLSX)" [ref=f2e329] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/xlsx
+                          - text: XLSX
+                        - text: ","
+                        - link "Download Catalog (XML)" [ref=f2e330] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/xml
+                          - text: XML
+                        - text: )
+                    - listitem [ref=f2e331]:
+                      - link "SAP Learning Hub" [ref=f2e332] [cursor=pointer]:
+                        - /url: https://www.sap.com/training-certification/learning-hub.html
+                    - listitem [ref=f2e333]:
+                      - link "SAP Training Shop" [ref=f2e334] [cursor=pointer]:
+                        - /url: https://training.sap.com
+                    - listitem [ref=f2e335]:
+                      - link "SAP Developer Center" [ref=f2e336] [cursor=pointer]:
+                        - /url: https://developers.sap.com/
+                    - listitem [ref=f2e337]:
+                      - link "SAP Community" [ref=f2e338] [cursor=pointer]:
+                        - /url: https://community.sap.com/
+                    - listitem [ref=f2e339]:
+                      - link "Newsletter" [ref=f2e340] [cursor=pointer]:
+                        - /url: https://www.sap.com/cmp/nl/sap-learning-hub-news/index.html?source=glo-lh-dotcom
+              - generic [ref=f2e341]:
+                - heading "Learning Support" [level=2] [ref=f2e342]
+                - region "Learning Support" [ref=f2e343]:
+                  - list "Learning Support column" [ref=f2e344]:
+                    - listitem [ref=f2e345]:
+                      - link "Get Support" [ref=f2e346] [cursor=pointer]:
+                        - /url: https://learning.sap.com/helpcenter
+                    - listitem [ref=f2e347]:
+                      - link "Share Feedback" [ref=f2e348] [cursor=pointer]:
+                        - /url: https://sapinsights.eu.qualtrics.com/jfe/form/SV_8H9jKmSs8akajD8
+                    - listitem [ref=f2e349]:
+                      - link "Release Notes" [ref=f2e350] [cursor=pointer]:
+                        - /url: https://learning.sap.com/release-notes
+              - generic [ref=f2e351]:
+                - heading "About SAP" [level=2] [ref=f2e352]
+                - region "About SAP" [ref=f2e353]:
+                  - list "About SAP column" [ref=f2e354]:
+                    - listitem [ref=f2e355]:
+                      - link "Company Information" [ref=f2e356] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/company.html
+                    - listitem [ref=f2e357]:
+                      - link "Copyright" [ref=f2e358] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/copyright.html
+                    - listitem [ref=f2e359]:
+                      - link "Trademark" [ref=f2e360] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/trademark.html
+                    - listitem [ref=f2e361]:
+                      - link "Worldwide Directory" [ref=f2e362] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/company/office-locations.html
+                    - listitem [ref=f2e363]:
+                      - link "Careers" [ref=f2e364] [cursor=pointer]:
+                        - /url: https://jobs.sap.com/
+                    - listitem [ref=f2e365]:
+                      - link "News and Press" [ref=f2e366] [cursor=pointer]:
+                        - /url: https://news.sap.com/
+              - generic [ref=f2e367]:
+                - heading "Site Information" [level=2] [ref=f2e368]
+                - region "Site Information" [ref=f2e369]:
+                  - list "Site Information column" [ref=f2e370]:
+                    - listitem [ref=f2e371]:
+                      - link "Privacy" [ref=f2e372] [cursor=pointer]:
+                        - /url: https://learning.sap.com/about/legal/privacy
+                    - listitem [ref=f2e373]:
+                      - link "Terms of Use" [ref=f2e374] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/terms-of-use.html
+                    - listitem [ref=f2e375]:
+                      - link "Legal Disclosure" [ref=f2e376] [cursor=pointer]:
+                        - /url: https://www.sap.com/corporate/en/legal/impressum.html
+                    - listitem [ref=f2e377]:
+                      - link "Do Not Share/Sell My Personal Information (US Learners Only)" [ref=f2e378] [cursor=pointer]:
+                        - /url: https://www.sap.com/registration/dnss.html
+                    - listitem [ref=f2e379]:
+                      - complementary "Open Cookie Preferences Modal" [ref=f2e380]:
+                        - link "Cookie Preferences button. To activate Press Enter." [ref=f2e381] [cursor=pointer]: Cookie Preferences
+          - generic [ref=f2e382]:
+            - link "SAP Facebook" [ref=f2e383] [cursor=pointer]:
+              - /url: https://www.facebook.com/SAP
+              - img "SAP Facebook" [ref=f2e384]
+            - link "SAP Youtube" [ref=f2e385] [cursor=pointer]:
+              - /url: https://www.youtube.com/SAPCommunities
+              - img "SAP Youtube" [ref=f2e386]
+            - link "SAP LinkedIn" [ref=f2e387] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/sap
+              - img "SAP LinkedIn" [ref=f2e388]
+          - button "Scroll to top" [ref=f2e390] [cursor=pointer]
+    - region "Notifications Alt+T"
+  - alert [ref=f2e394]

@@ -1,0 +1,559 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - banner [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - generic [ref=f1e7]:
+          - link [ref=f1e8] [cursor=pointer]:
+            - /url: https://sap.com
+          - link "Community" [ref=f1e10] [cursor=pointer]:
+            - /url: /
+        - list [ref=f1e12]:
+          - listitem [ref=f1e13]:
+            - link "Products and Technology" [ref=f1e14] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e15]:
+            - link "Groups" [ref=f1e16] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e17]:
+            - link "Developers" [ref=f1e18] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e19]:
+            - link "Partners" [ref=f1e20] [cursor=pointer]:
+              - /url: https://pages.community.sap.com/resources/partners
+          - listitem [ref=f1e21]:
+            - link "Events" [ref=f1e22] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e23]:
+            - link "Help Center" [ref=f1e24] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e25]:
+            - link "Topic Pages" [ref=f1e26] [cursor=pointer]:
+              - /url: https://pages.community.sap.com/topics
+      - list [ref=f1e28]:
+        - listitem [ref=f1e29]:
+          - link "Explore SAP" [ref=f1e30] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f1e31]:
+          - link [ref=f1e32] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f1e35]:
+          - link [ref=f1e36] [cursor=pointer]:
+            - /url: "#"
+            - img "Do_Truong88" [ref=f1e37]
+    - generic [ref=f1e42]:
+      - generic [ref=f1e46]:
+        - generic [ref=f1e49]:
+          - navigation "breadcrumbs" [ref=f1e51]:
+            - list [ref=f1e52]:
+              - listitem [ref=f1e53]:
+                - link "SAP Community" [ref=f1e54] [cursor=pointer]:
+                  - /url: /
+              - text: / 
+              - listitem [ref=f1e55]:
+                - text: /
+                - link "Products and Technology" [ref=f1e56] [cursor=pointer]:
+                  - /url: /t5/products-and-technology/ct-p/products
+              - text: / 
+              - listitem [ref=f1e57]:
+                - text: /
+                - link "Technology" [ref=f1e58] [cursor=pointer]:
+                  - /url: /t5/technology/ct-p/technology
+              - text: / 
+              - listitem [ref=f1e59]:
+                - text: /
+                - link "Technology Blog Posts by Members" [ref=f1e60] [cursor=pointer]:
+                  - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members
+              - text: / 
+              - listitem [ref=f1e61]:
+                - text: /
+                - link "OneDrive Integration using Microsoft Graph API in SAP CPI" [disabled] [ref=f1e62]: OneDrive Integration using Microsoft Graph API in ...
+          - generic [ref=f1e64]:
+            - link "Community Notifications" [ref=f1e66] [cursor=pointer]:
+              - /url: /t5/notificationfeed/page
+              - text:  Community Notifications
+            - link "Messages" [ref=f1e68] [cursor=pointer]:
+              - /url: /t5/notes/privatenotespage
+              - text:  Messages
+            - generic [ref=f1e69]:
+              - button "Expand View Community settings" [ref=f1e70] [cursor=pointer]:
+                - generic "Expand View Community settings" [ref=f1e71]: 
+              - text:  
+        - text:  
+        - generic: 
+      - generic [ref=f1e81]:
+        - generic [ref=f1e84]:
+          - text: 
+          - generic [ref=f1e87]:
+            - heading [level=2] [ref=f1e88]:
+              - link "OneDrive Integration using Microsoft Graph API in SAP CPI" [ref=f1e90] [cursor=pointer]:
+                - /url: /t5/technology-blog-posts-by-members/onedrive-integration-using-microsoft-graph-api-in-sap-cpi/ba-p/13578206
+            - text:  
+          - generic [ref=f1e93]:
+            - link " Subscribe" [ref=f1e95] [cursor=pointer]:
+              - /url: https://community.sap.com/t5/blogs/v2/blogarticlepage.addthreaduseremailsubscription/thread-uid/13578206?t:ac=blog-id/technology-blog-members/article-id/164951&t:cp=subscriptions/contributions/threadactions
+            - button "Show OneDrive Integration using Microsoft Graph API in SAP CPI post option menu" [ref=f1e96] [cursor=pointer]: Options 
+          - generic "Posted on" [ref=f1e98]: ‎2023 Nov 15 9:10 AM
+        - generic [ref=f1e100]:
+          - generic [ref=f1e102]:
+            - img "PratyushPatra" [ref=f1e105]
+            - generic [ref=f1e106]:
+              - link "View Profile of PratyushPatra" [ref=f1e108] [cursor=pointer]:
+                - /url: https://community.sap.com/t5/user/viewprofilepage/user-id/167531
+                - text: PratyushPatra
+              - generic [ref=f1e109]: Explorer
+          - generic [ref=f1e111]:
+            - generic [ref=f1e112]:  5,384 Views
+            - generic [ref=f1e113]:
+              - generic [ref=f1e116]: "0"
+              - text: Comments
+            - generic [ref=f1e118]:
+              - link "3 Likes" [ref=f1e120] [cursor=pointer]:
+                - /url: /t5/kudos/messagepage/board-id/technology-blog-members/message-id/164951/tab/all-users
+              - button "Click here to like this post" [ref=f1e122] [cursor=pointer]: 
+        - list [ref=f1e127]:
+          - heading "SAP Managed Tags" [level=5] [ref=f1e128]
+          - listitem [ref=f1e129]:
+            - link "Cloud Integration" [ref=f1e130] [cursor=pointer]:
+              - /url: https://community.sap.com/t5/c-khhcw49343/Cloud%2520Integration/pd-p/67837800100800006801
+      - generic [ref=f1e135]:
+        - generic [ref=f1e137]:
+          - generic [ref=f1e141]:
+            - text: Hi all, Recently I have got a requirement to integrate SAP CPI with OneDrive.The requirement is the sender system would send an excel file in .xlsx format and I need to add that excel file inside a folder in the OneDrive. Microsoft Graph is a
+            - link "Microsoft" [ref=f1e142] [cursor=pointer]:
+              - /url: https://en.wikipedia.org/wiki/Microsoft
+            - text: API developer platform that connects multiple services and devices.
+            - strong [ref=f1e143]: "Prerequisites:"
+            - list [ref=f1e144]:
+              - listitem [ref=f1e145]: OneDrive Service Account(Personnel/Business) with application Developer role.
+              - listitem [ref=f1e146]: Create application in Microsoft Application Registration Portal.
+              - listitem [ref=f1e147]: Create a client secret.
+              - listitem [ref=f1e148]: Add API permissions to authorize our app to access OneDrive.
+            - strong [ref=f1e149]: Set Up in OneDrive
+            - text: Step-1
+            - paragraph [ref=f1e150]
+            - text: Step-2
+            - paragraph [ref=f1e152]
+            - text: Step-3
+            - paragraph [ref=f1e154]
+            - text: Step-4
+            - paragraph [ref=f1e156]
+            - text: Step-5
+            - paragraph [ref=f1e158]
+            - text: Step-6
+            - paragraph [ref=f1e160]
+            - text: Step-7
+            - paragraph [ref=f1e162]
+            - text: Step-8
+            - paragraph [ref=f1e164]
+            - text: Step-9
+            - paragraph [ref=f1e166]
+            - text: Step-10
+            - paragraph [ref=f1e168]
+            - strong [ref=f1e170]: Set Up in Integration Flow
+            - text: I need to send the excel files to this folder
+            - paragraph [ref=f1e171]
+            - text: In my flow the excel file is coming to me as a base64 encoded format from the sender through process direct adapter.
+            - paragraph [ref=f1e173]
+            - emphasis [ref=f1e175]:
+              - strong [ref=f1e176]: Step-1
+            - paragraph [ref=f1e177]: Create a header to set Content-Type as application/x-www-form-urlencoded
+            - emphasis [ref=f1e179]:
+              - strong [ref=f1e180]: Step-2
+            - text: Create a property to store the incoming payload.
+            - paragraph [ref=f1e181]
+            - emphasis [ref=f1e183]:
+              - strong [ref=f1e184]: Step-3
+            - text: Set Client ID,Client Secret and grant-type =client_credentials for basic auth.
+            - paragraph [ref=f1e185]
+            - emphasis [ref=f1e187]:
+              - strong [ref=f1e188]: Step-4
+            - text: Create a property for storing the base url-https://login.microsoftonline.com
+            - paragraph [ref=f1e189]
+            - emphasis [ref=f1e191]:
+              - strong [ref=f1e192]: Step-5
+            - text: Add a request reply and in address put the OAuth url generated in Graph api it looks like baseurl/dqjscbejhcbe2hbcbehdbqhjvcewvceecwvh/oauth2/v2.0/token
+            - paragraph [ref=f1e193]
+            - emphasis [ref=f1e195]:
+              - strong [ref=f1e196]: Step-6
+            - text: The response would be in JSON format so we require to convert it to XML for further processing.So , here we add a JSON to XML Converter.
+            - emphasis [ref=f1e197]:
+              - strong [ref=f1e198]: Step-7
+            - text: After this add a Content modifier to store the bearer token in a property.
+            - paragraph [ref=f1e199]
+            - emphasis [ref=f1e201]:
+              - strong [ref=f1e202]: Step-8
+            - text: Then again add a content-modifier with setting headers and setting the original payload that we stored in a property.
+            - paragraph [ref=f1e203]
+            - paragraph [ref=f1e205]
+            - emphasis [ref=f1e207]:
+              - strong [ref=f1e208]: Step-9
+            - text: Now we will send the data to OneDrive using the api in the format
+            - 'link "https://graph.microsoft.com/v1.0/sites/{baseurlofonedrive}/drives/root:/{Folder_Name}/{filename}.xls..." [ref=f1e209] [cursor=pointer]':
+              - /url: "https://graph.microsoft.com/v1.0/sites/{baseurlofonedrive}/drives/root:/{Folder_Name}/{filename}.xlsx:/content"
+            - text: And also pass the Bearer header that we created in the request reply.
+            - paragraph [ref=f1e210]
+            - strong [ref=f1e213]: SUMMARY
+            - text: Finally after deploying the artifact and giving input as the excel file via postman the file is uploaded to sharepoint.
+          - list "TAGS" [ref=f1e215]:
+            - listitem [aria-hidden] [ref=f1e216]: "TAGS:"
+            - listitem [ref=f1e217]:
+              - link "CPI" [ref=f1e218] [cursor=pointer]:
+                - /url: /t5/tag/CPI/tg-p/board-id/technology-blog-members
+            - listitem [ref=f1e219]:
+              - link "onedrive" [ref=f1e220] [cursor=pointer]:
+                - /url: /t5/tag/onedrive/tg-p/board-id/technology-blog-members
+          - button "Add Tag..." [ref=f1e221] [cursor=pointer]: Add tags
+          - generic [ref=f1e222]:
+            - link "" [ref=f1e223] [cursor=pointer]:
+              - /url: /#email
+            - generic [ref=f1e225]:
+              - link "" [ref=f1e226] [cursor=pointer]:
+                - /url: "#"
+              - text:  
+          - generic [ref=f1e228]:
+            - button "3 Likes" [ref=f1e229] [cursor=pointer]:
+              - generic [ref=f1e233]:
+                - generic [ref=f1e234]: "3"
+                - generic [ref=f1e235]: Likes
+            - button "Comment" [ref=f1e236] [cursor=pointer]
+          - generic [ref=f1e238]:
+            - generic [ref=f1e240]:
+              - heading "Comment" [level=3] [ref=f1e241]
+              - generic [ref=f1e244]:
+                - alert [ref=f1e246]:
+                  - paragraph [ref=f1e247]: You have autosaved content from 6:33 AM.
+                  - link "Load" [ref=f1e248] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/onedrive-integration-using-microsoft-graph-api-in-sap-cpi/ba-p/13578206/load-autosave/true#form_1
+                  - text: or
+                  - link "Discard" [ref=f1e249] [cursor=pointer]:
+                    - /url: https://community.sap.com/t5/blogs/v2/blogarticlepage.commenteditorform.link:discardautosave?t:ac=blog-id/technology-blog-members/article-id/164951
+                - generic [ref=f1e250]:
+                  - link "Preview" [ref=f1e251] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=f1e257]:
+                    - generic [ref=f1e258]:
+                      - generic:         
+                      - application [ref=f1e259]:
+                        - generic [ref=f1e260]:
+                          - group [ref=f1e263]:
+                            - generic [ref=f1e264]:
+                              - toolbar [ref=f1e265]:
+                                - generic [ref=f1e266]:
+                                  - group:
+                                    - generic:
+                                      - text: 
+                                      - button "Format" [ref=f1e267]:
+                                        - button "Format" [ref=f1e268] [cursor=pointer]:
+                                          - generic [ref=f1e269]: Paragraph
+                                      - button "Align left" [ref=f1e271]:
+                                        - button "Align left" [ref=f1e272] [cursor=pointer]:
+                                          - generic [ref=f1e273]: 
+                                      - button "Align center" [ref=f1e274]:
+                                        - button "Align center" [ref=f1e275] [cursor=pointer]:
+                                          - generic [ref=f1e276]: 
+                                      - button "Align right" [ref=f1e277]:
+                                        - button "Align right" [ref=f1e278] [cursor=pointer]:
+                                          - generic [ref=f1e279]: 
+                                      - button "Justify" [ref=f1e280]:
+                                        - button "Justify" [ref=f1e281] [cursor=pointer]:
+                                          - generic [ref=f1e282]: 
+                                      - button "Decrease indent" [ref=f1e283]:
+                                        - button "Decrease indent" [ref=f1e284] [cursor=pointer]:
+                                          - generic [ref=f1e285]: 
+                                      - button "Increase indent" [ref=f1e286]:
+                                        - button "Increase indent" [ref=f1e287] [cursor=pointer]:
+                                          - generic [ref=f1e288]: 
+                                  - group:
+                                    - generic:
+                                      - button "Numbered list" [ref=f1e289]:
+                                        - button "Numbered list" [ref=f1e290] [cursor=pointer]:
+                                          - generic [ref=f1e291]: 
+                                        - button "Numbered list" [ref=f1e292] [cursor=pointer]
+                                      - button "Bullet list" [ref=f1e294]:
+                                        - button "Bullet list" [ref=f1e295] [cursor=pointer]:
+                                          - generic [ref=f1e296]: 
+                                        - button "Bullet list" [ref=f1e297] [cursor=pointer]
+                                  - group:
+                                    - generic:
+                                      - button "Insert/edit link" [ref=f1e299]:
+                                        - button "Insert/edit link" [ref=f1e300] [cursor=pointer]:
+                                          - generic [ref=f1e301]: 
+                                      - button "Insert/Edit code sample" [ref=f1e302]:
+                                        - button "Insert/Edit code sample" [ref=f1e303] [cursor=pointer]:
+                                          - generic [ref=f1e304]: 
+                              - toolbar [ref=f1e305]:
+                                - generic [ref=f1e306]:
+                                  - group:
+                                    - generic:
+                                      - button "Bold" [ref=f1e307]:
+                                        - button "Bold" [ref=f1e308] [cursor=pointer]:
+                                          - generic [ref=f1e309]: 
+                                      - button "Italic" [ref=f1e310]:
+                                        - button "Italic" [ref=f1e311] [cursor=pointer]:
+                                          - generic [ref=f1e312]: 
+                                      - button "Underline" [ref=f1e313]:
+                                        - button "Underline" [ref=f1e314] [cursor=pointer]:
+                                          - generic [ref=f1e315]: 
+                                      - button "Strikethrough" [ref=f1e316]:
+                                        - button "Strikethrough" [ref=f1e317] [cursor=pointer]:
+                                          - generic [ref=f1e318]: 
+                                      - button "Font Family" [ref=f1e319]:
+                                        - button "Font Family" [ref=f1e320] [cursor=pointer]:
+                                          - generic [ref=f1e321]: 
+                                      - button "Font Sizes" [ref=f1e323]:
+                                        - button "Font Sizes" [ref=f1e324] [cursor=pointer]:
+                                          - generic [ref=f1e325]: 
+                                      - button "Text color" [ref=f1e327]:
+                                        - button "Text color" [ref=f1e328] [cursor=pointer]:
+                                          - generic [ref=f1e329]: 
+                                        - button "Text color" [ref=f1e331] [cursor=pointer]
+                                      - button "Insert a spoiler tag" [ref=f1e333]:
+                                        - button "Insert a spoiler tag" [ref=f1e334] [cursor=pointer]:
+                                          - generic [ref=f1e335]: 
+                                      - button "Clear formatting" [ref=f1e336]:
+                                        - button "Clear formatting" [ref=f1e337] [cursor=pointer]:
+                                          - generic [ref=f1e338]: 
+                                      - button "Quote" [ref=f1e339]:
+                                        - button "Quote" [ref=f1e340] [cursor=pointer]:
+                                          - generic [ref=f1e341]: 
+                                  - group:
+                                    - button "Insert emoji" [ref=f1e342]:
+                                      - button "Insert emoji" [ref=f1e343] [cursor=pointer]:
+                                        - generic [ref=f1e344]: 
+                                  - group:
+                                    - generic:
+                                      - button "Insert Photos" [ref=f1e345]:
+                                        - button "Insert Photos" [ref=f1e346] [cursor=pointer]:
+                                          - generic [ref=f1e347]: 
+                                      - button "Insert video" [ref=f1e348]:
+                                        - button "Insert video" [ref=f1e349] [cursor=pointer]:
+                                          - generic [ref=f1e350]: 
+                                      - button "Table" [ref=f1e351]:
+                                        - button "Table" [ref=f1e352] [cursor=pointer]:
+                                          - generic [ref=f1e353]: 
+                                      - button "Source code" [ref=f1e355]:
+                                        - button "Source code" [ref=f1e356] [cursor=pointer]
+                          - group [ref=f1e358]:
+                            - iframe [ref=f1e359]:
+                              - paragraph [ref=f4e2]
+                          - group:
+                            - generic: 
+                      - generic [ref=f1e366]:
+                        - text: "Hint:"
+                        - generic [ref=f1e367]: "# links to products, @ links to members"
+                    - text: 
+            - generic [ref=f1e371]:
+              - generic [ref=f1e372]:
+                - checkbox "Email me when someone replies" [checked] [ref=f1e375]
+                - generic [ref=f1e376]: Email me when someone replies
+              - generic [ref=f1e378]:
+                - button "Post Your Comment" [ref=f1e380] [cursor=pointer]
+                - button "Cancel" [ref=f1e382] [cursor=pointer]
+        - generic [ref=f1e384]:
+          - generic [ref=f1e388]:
+            - heading "Labels in this area" [level=3] [ref=f1e391]
+            - generic [ref=f1e396]:
+              - list [ref=f1e397]:
+                - listitem [ref=f1e398]:
+                  - link "\"" [ref=f1e399] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22
+                  - text: "2"
+                - listitem [ref=f1e400]:
+                  - link "\"ABAP Cloud\"" [ref=f1e401] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22abap%20cloud%22
+                  - text: "1"
+                - listitem [ref=f1e402]:
+                  - link "\"ABAP Webservices\"" [ref=f1e403] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22abap%20webservices%22
+                  - text: "2"
+                - listitem [ref=f1e404]:
+                  - link "\"ABAP\"" [ref=f1e405] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22abap%22
+                  - text: "4"
+                - listitem [ref=f1e406]:
+                  - link "\"Actions in SAP Build\"" [ref=f1e407] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22actions%20in%20sap%20build%22
+                  - text: "1"
+                - listitem [ref=f1e408]:
+                  - link "\"Adoption\"" [ref=f1e409] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22adoption%22
+                  - text: "1"
+                - listitem [ref=f1e410]:
+                  - link "\"advanced filtering\"" [ref=f1e411] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22advanced%20filtering%22
+                  - text: "1"
+                - listitem [ref=f1e412]:
+                  - link "\"AI Transparency\"" [ref=f1e413] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22ai%20transparency%22
+                  - text: "1"
+                - listitem [ref=f1e414]:
+                  - link "\"AI\"" [ref=f1e415] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22ai%22
+                  - text: "4"
+                - listitem [ref=f1e416]:
+                  - link "\"Analytical App\"" [ref=f1e417] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22analytical%20app%22
+                  - text: "1"
+                - listitem [ref=f1e418]:
+                  - link "\"Analytics\"" [ref=f1e419] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22analytics%22
+                  - text: "4"
+                - listitem [ref=f1e420]:
+                  - link "\"API Management\"" [ref=f1e421] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members/label-name/%22api%20management%22
+                  - text: "5"
+              - navigation "Use the previous and next links to move between pages. Use the page number links to go directly to a page." [ref=f1e422]:
+                - list [ref=f1e423]:
+                  - listitem [ref=f1e424]:
+                    - generic [ref=f1e425]: 
+                    - text: 
+                  - listitem [ref=f1e426]:
+                    - link "Next Page" [ref=f1e427] [cursor=pointer]:
+                      - /url: https://community.sap.com/t5/technology-blog-posts-by-members/onedrive-integration-using-microsoft-graph-api-in-sap-cpi/ba-p/13578206/page/2
+                      - text: 
+                    - text: 
+          - generic [ref=f1e431]:
+            - generic [ref=f1e432]: Related Content
+            - list [ref=f1e437]:
+              - listitem [ref=f1e438]:
+                - 'link "Beyond Data Silos: Powering the Autonomous Enterprise with SAP''s Next-Generation Data Fabric and AI" [ref=f1e439] [cursor=pointer]':
+                  - /url: /t5/technology-blog-posts-by-members/beyond-data-silos-powering-the-autonomous-enterprise-with-sap-s-next/ba-p/14514265
+                - generic [ref=f1e440]:
+                  - text: in
+                  - link "Technology Blog Posts by Members" [ref=f1e441] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members
+                  - time [ref=f1e442]: Saturday
+              - listitem [ref=f1e443]:
+                - 'link "SAP TechEd 2026 Berlin: Key Innovations, AI Breakthroughs and What''s New in the SAP Ecosystem" [ref=f1e444] [cursor=pointer]':
+                  - /url: /t5/technology-blog-posts-by-members/sap-teched-2026-berlin-key-innovations-ai-breakthroughs-and-what-s-new-in/ba-p/14513987
+                - generic [ref=f1e445]:
+                  - text: in
+                  - link "Technology Blog Posts by Members" [ref=f1e446] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members
+                  - time [ref=f1e447]: Friday
+              - listitem [ref=f1e448]:
+                - link "Anomaly Detection with AI in SAP Cloud ALM for Operations" [ref=f1e449] [cursor=pointer]:
+                  - /url: /t5/technology-blog-posts-by-sap/anomaly-detection-with-ai-in-sap-cloud-alm-for-operations/ba-p/14513436
+                - generic [ref=f1e450]:
+                  - text: in
+                  - link "Technology Blog Posts by SAP" [ref=f1e451] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-sap/bg-p/technology-blog-sap
+                  - time [ref=f1e452]: Friday
+              - listitem [ref=f1e453]:
+                - link "Simplified setup of Custom Document Grounding for SAP Joule for Consultants using CIAS Automation" [ref=f1e454] [cursor=pointer]:
+                  - /url: /t5/technology-blog-posts-by-sap/simplified-setup-of-custom-document-grounding-for-sap-joule-for-consultants/ba-p/14513078
+                - generic [ref=f1e455]:
+                  - text: in
+                  - link "Technology Blog Posts by SAP" [ref=f1e456] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-sap/bg-p/technology-blog-sap
+                  - time [ref=f1e457]: Thursday
+              - listitem [ref=f1e458]:
+                - link "Putting the SAP Cloud ALM Service Request API with AI help to Work" [ref=f1e459] [cursor=pointer]:
+                  - /url: /t5/technology-blog-posts-by-members/putting-the-sap-cloud-alm-service-request-api-with-ai-help-to-work/ba-p/14511777
+                - generic [ref=f1e460]:
+                  - text: in
+                  - link "Technology Blog Posts by Members" [ref=f1e461] [cursor=pointer]:
+                    - /url: /t5/technology-blog-posts-by-members/bg-p/technology-blog-members
+                  - time [ref=f1e462]: Thursday
+          - generic [ref=f1e466]:
+            - heading "Top Liked Authors" [level=3] [ref=f1e469]
+            - generic [ref=f1e471]:
+              - generic [ref=f1e473]:
+                - text: 
+                - link [ref=f1e476] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/9863
+                  - img "WouterLemaire" [ref=f1e478]
+                  - generic [ref=f1e481]:
+                    - img "SAP Mentor" [ref=f1e482]
+                    - text: WouterLemaire
+                - 'img "Number of kudos: 29" [ref=f1e483]':  29
+                - link "Siarhei Siarhei" [ref=f1e486] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/84286
+                  - img "Siarhei" [ref=f1e488]
+                  - generic [ref=f1e489]: Siarhei
+                - 'img "Number of kudos: 25" [ref=f1e492]':  25
+                - link "pvsbprasad pvsbprasad" [ref=f1e495] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/7820
+                  - img "pvsbprasad" [ref=f1e497]
+                  - generic [ref=f1e498]: pvsbprasad
+                - 'img "Number of kudos: 24" [ref=f1e501]':  24
+                - link "AkumaryafirAk AkumaryafirAk" [ref=f1e504] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/1430983
+                  - img "AkumaryafirAk" [ref=f1e506]
+                  - generic [ref=f1e507]: AkumaryafirAk
+                - 'img "Number of kudos: 17" [ref=f1e510]':  17
+                - link "RanjeetKr RanjeetKr" [ref=f1e513] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/44540
+                  - img "RanjeetKr" [ref=f1e515]
+                  - generic [ref=f1e516]: RanjeetKr
+                - 'img "Number of kudos: 12" [ref=f1e519]':  12
+                - link "Tano_B Tano_B" [ref=f1e522] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/1661359
+                  - img "Tano_B" [ref=f1e524]
+                  - generic [ref=f1e525]: Tano_B
+                - 'img "Number of kudos: 10" [ref=f1e528]':  10
+                - link "shalabhkumar shalabhkumar" [ref=f1e531] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/2036322
+                  - img "shalabhkumar" [ref=f1e533]
+                  - generic [ref=f1e534]: shalabhkumar
+                - 'img "Number of kudos: 10" [ref=f1e537]':  10
+                - link "patelyogesh patelyogesh" [ref=f1e540] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/126973
+                  - img "patelyogesh" [ref=f1e542]
+                  - generic [ref=f1e543]: patelyogesh
+                - 'img "Number of kudos: 9" [ref=f1e546]':  9
+                - link [ref=f1e549] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/2291537
+                  - img "venkatamandavilli" [ref=f1e551]
+                  - generic [ref=f1e552]: venkatamandavilli
+                - 'img "Number of kudos: 7" [ref=f1e556]':  7
+                - link [ref=f1e559] [cursor=pointer]:
+                  - /url: /t5/user/viewprofilepage/user-id/789
+                  - img "MioYasutake" [ref=f1e561]
+                  - generic [ref=f1e564]:
+                    - img "SAP Champion" [ref=f1e565]
+                    - text: MioYasutake
+                - 'img "Number of kudos: 7" [ref=f1e566]':  7
+              - link "View all " [ref=f1e568] [cursor=pointer]:
+                - /url: /t5/forums/kudosleaderboardpage/board-id/technology-blog-members/timerange/one_month/page/1/tab/authors
+      - contentinfo [ref=f1e576]:
+        - generic [ref=f1e577]:
+          - list [ref=f1e579]:
+            - listitem [ref=f1e580]:
+              - link "Privacy" [ref=f1e581] [cursor=pointer]:
+                - /url: https://pages.community.sap.com/resources/sap-community-privacy-statement
+            - listitem [ref=f1e582]:
+              - link "Terms of Use" [ref=f1e583] [cursor=pointer]:
+                - /url: https://www.sap.com/about/legal/terms-of-use.html
+            - listitem [ref=f1e584]:
+              - link "Copyright" [ref=f1e585] [cursor=pointer]:
+                - /url: https://www.sap.com/about/legal/copyright.html
+            - listitem [ref=f1e586]:
+              - link "Legal Disclosure" [ref=f1e587] [cursor=pointer]:
+                - /url: https://www.sap.com/about/legal/impressum.html
+            - listitem [ref=f1e588]:
+              - link "Trademark" [ref=f1e589] [cursor=pointer]:
+                - /url: https://www.sap.com/about/legal/trademark.html
+            - listitem [ref=f1e590]:
+              - link "Support" [ref=f1e591] [cursor=pointer]:
+                - /url: https://pages.community.sap.com/resources/moderation
+            - listitem [ref=f1e592]:
+              - link "Cookie Preferences" [ref=f1e593] [cursor=pointer]:
+                - /url: "#"
+          - generic [ref=f1e596]:
+            - heading "Follow" [level=4] [ref=f1e597]
+            - list [ref=f1e598]:
+              - listitem [ref=f1e599]:
+                - link "Visit the SAP Facebook page for SAP Community" [ref=f1e600] [cursor=pointer]:
+                  - /url: https://www.facebook.com/sapcommunity
+              - listitem [ref=f1e603]:
+                - link "Follow SAP Community on Bluesky" [ref=f1e604] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/sapcommunity.bsky.social
+              - listitem [ref=f1e607]:
+                - link "Subscribe to the SAP Community channel on YouTube" [ref=f1e608] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@SAPCommunity
+              - listitem [ref=f1e611]:
+                - link "Follow SAP Developers on LinkedIn" [ref=f1e612] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/showcase/sap-developers
+  - banner
+  - complementary "Open Cookie Preferences Modal"

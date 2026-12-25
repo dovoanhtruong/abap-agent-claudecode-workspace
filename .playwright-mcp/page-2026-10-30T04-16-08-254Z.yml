@@ -1,0 +1,323 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e4]:
+      - banner [ref=f2e7]:
+        - generic [ref=f2e8]:
+          - generic [ref=f2e9]:
+            - link "SAP Logo" [ref=f2e11] [cursor=pointer]:
+              - /url: https://sap.com
+            - link "Learning" [ref=f2e14] [cursor=pointer]:
+              - /url: /
+          - navigation "Main links" [ref=f2e16]:
+            - list "Main links" [ref=f2e18]:
+              - listitem [ref=f2e19]:
+                - button "Browse" [ref=f2e24] [cursor=pointer]:
+                  - generic "Browse" [ref=f2e25]
+              - listitem [ref=f2e27]:
+                - button "Get certified" [ref=f2e32] [cursor=pointer]:
+                  - generic "Get certified" [ref=f2e33]
+              - listitem [ref=f2e35]:
+                - button "My Learning" [ref=f2e40] [cursor=pointer]:
+                  - generic "My Learning" [ref=f2e41]
+              - listitem [ref=f2e43]:
+                - paragraph [ref=f2e46]:
+                  - link "Subscribe" [ref=f2e48] [cursor=pointer]:
+                    - /url: https://learning.sap.com/learninghub-subscriptions?url_id=text-nav-header
+            - button "Explore SAP" [ref=f2e53] [cursor=pointer]:
+              - generic "Explore SAP" [ref=f2e54]
+          - generic [ref=f2e56]:
+            - generic "Open search" [ref=f2e57] [cursor=pointer]:
+              - button "Open search" [ref=f2e58]:
+                - img "Open search" [ref=f2e59]
+            - link "Notifications" [ref=f2e66] [cursor=pointer]:
+              - /url: https://notify.sap.com/inbox/training
+              - img "icon-NotificationBell" [ref=f2e68]
+            - generic [ref=f2e75]:
+              - button "Profile" [ref=f2e76] [cursor=pointer]:
+                - img "user avatar" [ref=f2e78]
+              - generic: Log Out
+      - main [ref=f2e80]:
+        - generic [ref=f2e81]:
+          - navigation "Breadcrumb" [ref=f2e84]:
+            - list [ref=f2e85]:
+              - listitem [ref=f2e86]:
+                - link "Home" [ref=f2e88] [cursor=pointer]:
+                  - /url: /
+                - generic [ref=f2e91]: /
+              - listitem [ref=f2e92]:
+                - link "Browse" [ref=f2e94] [cursor=pointer]:
+                  - /url: https://learning.sap.com/browse
+                - generic [ref=f2e95]: /
+              - listitem [ref=f2e96]:
+                - link "Courses" [ref=f2e98] [cursor=pointer]:
+                  - /url: https://learning.sap.com/courses
+                - generic [ref=f2e99]: /
+              - listitem [ref=f2e100]:
+                - generic [ref=f2e101]:
+                  - link "Introducing Joule Studio" [disabled]
+          - group "Introducing Joule Studio" [ref=f2e104]:
+            - generic [ref=f2e105]:
+              - list [ref=f2e107]:
+                - listitem "Course" [ref=f2e108]
+              - heading "Introducing Joule Studio" [level=1] [ref=f2e110]
+              - text: This course prepares you to understand Joule Studio.
+              - generic [ref=f2e111]:
+                - list [ref=f2e112]:
+                  - listitem "1hr 16min" [ref=f2e113]
+                  - listitem [aria-hidden] [ref=f2e117]: •
+                  - listitem "Beginner" [ref=f2e118]
+                  - listitem [aria-hidden] [ref=f2e122]: •
+                  - listitem "4 Units" [ref=f2e123]
+                  - listitem [aria-hidden] [ref=f2e128]: •
+                  - listitem "Leads to Achievement" [ref=f2e129]
+                - link "Resume learning" [ref=f2e135] [cursor=pointer]:
+                  - /url: /courses/introducing-joule-studio/ai-agents-in-joule-studio_c2aee50f-b92f-4cfc-8e77-d11e7fbf8a44
+          - generic [ref=f2e143]:
+            - generic [ref=f2e144]:
+              - generic [ref=f2e146]:
+                - heading "About this course" [level=2] [ref=f2e147]
+                - generic [ref=f2e148]:
+                  - generic [ref=f2e149]:
+                    - paragraph [ref=f2e150]: "This course will prepare you to:"
+                    - list [ref=f2e151]:
+                      - listitem [ref=f2e152]: know and describe what Joule Studio is and how it is positioned in the SAP Business AI Platform. Furthermore, you will be able to understand how you can use Joule Studio and Joule Work, Agents and n8n automations available in Joule Studio.
+                  - button "See More" [ref=f2e154] [cursor=pointer]
+              - generic [ref=f2e156]:
+                - generic [ref=f2e161]:
+                  - paragraph [ref=f2e162]: Upgrade to AI-powered learning
+                  - generic [ref=f2e163]: Get tailored answers, tune into podcasts, and dive deeper with interactive study guides, mind maps, FAQs and more.
+                - button "Subscribe to SAP Learning Hub" [ref=f2e165]
+              - generic [ref=f2e172]:
+                - heading "Learn" [level=2] [ref=f2e173]
+                - generic [ref=f2e174]:
+                  - generic [ref=f2e175]:
+                    - generic [ref=f2e178]:
+                      - generic [ref=f2e179]:
+                        - generic [ref=f2e180]:
+                          - generic [ref=f2e181]: Unit 1
+                          - button "expand" [ref=f2e184] [cursor=pointer]
+                        - link [ref=f2e187] [cursor=pointer]:
+                          - /url: /courses/introducing-joule-studio/what-is-the-sap-business-ai-platform_a4cb3085-5c53-48fc-8323-9cec86b4a95e
+                          - 'heading "Big-Picture: SAP Business AI Platform" [level=3] [ref=f2e188]'
+                      - list [ref=f2e191]:
+                        - listitem [ref=f2e192]: 1 Lesson
+                        - listitem [ref=f2e196]: 2 min
+                    - generic [ref=f2e201]: "1"
+                  - generic [ref=f2e203]:
+                    - generic [ref=f2e206]:
+                      - generic [ref=f2e207]:
+                        - generic [ref=f2e208]:
+                          - generic [ref=f2e209]: Unit 2
+                          - button "expand" [ref=f2e212] [cursor=pointer]
+                        - link [ref=f2e215] [cursor=pointer]:
+                          - /url: /courses/introducing-joule-studio/introducing-joule-studio_c8026bc0-f709-42e7-b415-cab94c23c813
+                          - heading "Joule Studio" [level=3] [ref=f2e216]
+                      - list [ref=f2e219]:
+                        - listitem [ref=f2e220]: 2 Lessons
+                        - listitem [ref=f2e224]: 25 min
+                    - generic [ref=f2e229]: "2"
+                  - generic [ref=f2e231]:
+                    - generic [ref=f2e234]:
+                      - generic [ref=f2e235]:
+                        - generic [ref=f2e236]:
+                          - generic [ref=f2e237]: Unit 3
+                          - button "expand" [ref=f2e240] [cursor=pointer]
+                        - link [ref=f2e243] [cursor=pointer]:
+                          - /url: /courses/introducing-joule-studio/ai-agents-in-joule-studio_c2aee50f-b92f-4cfc-8e77-d11e7fbf8a44
+                          - heading "AI Agents in Joule Studio" [level=3] [ref=f2e244]
+                      - list [ref=f2e247]:
+                        - listitem [ref=f2e248]: 3 Lessons
+                        - listitem [ref=f2e252]: 45 min
+                    - generic [ref=f2e257]: "3"
+                  - generic [ref=f2e259]:
+                    - generic [ref=f2e262]:
+                      - generic [ref=f2e263]:
+                        - generic [ref=f2e264]:
+                          - generic [ref=f2e265]: Unit 4
+                          - button "expand" [ref=f2e268] [cursor=pointer]
+                        - link [ref=f2e271] [cursor=pointer]:
+                          - /url: /courses/introducing-joule-studio/creating-n8n-workflows-in-joule-studio_d5f93929-9d6d-451c-8808-6ffc1646f2d0
+                          - heading "n8n Workflows in Joule Studio" [level=3] [ref=f2e272]
+                      - list [ref=f2e275]:
+                        - listitem [ref=f2e276]: 1 Lesson
+                        - listitem [ref=f2e280]: 4 min
+                    - generic [ref=f2e283]: "4"
+                  - generic [ref=f2e289]:
+                    - generic [ref=f2e290]:
+                      - paragraph [ref=f2e291]: Introducing Joule Studio
+                      - paragraph [ref=f2e292]: Beginner Level
+                    - generic [ref=f2e293]:
+                      - img "SAP" [ref=f2e294]
+                      - text: Course Completion
+                - generic [ref=f2e306]:
+                  - button "Collapse content" [expanded] [ref=f2e307] [cursor=pointer]:
+                    - generic [ref=f2e309]:
+                      - generic [ref=f2e310]:
+                        - heading "Level up your skills" [level=3] [ref=f2e311]
+                        - generic [ref=f2e312]: Subscription
+                      - paragraph [ref=f2e314]: Optional but recommended to boost your expertise.
+                  - region [ref=f2e317]:
+                    - generic [ref=f2e318]:
+                      - link [ref=f2e319] [cursor=pointer]:
+                        - /url: /live-sessions/quick-start-to-the-new-joule-studio-certification
+                        - article [ref=f2e322]:
+                          - generic [ref=f2e324]:
+                            - generic [ref=f2e325]: Live Session
+                            - heading "Quick-start to the new Joule Studio Certification" [level=3] [ref=f2e332]
+                      - link [ref=f2e335] [cursor=pointer]:
+                        - /url: /live-sessions/joule-studio-2-0
+                        - article [ref=f2e338]:
+                          - generic [ref=f2e340]:
+                            - generic [ref=f2e341]: Live Session
+                            - heading "Joule Studio 2.0" [level=3] [ref=f2e348]
+                      - link [ref=f2e351] [cursor=pointer]:
+                        - /url: /live-sessions/building-agents-in-joule-studio-step-by-step
+                        - article [ref=f2e354]:
+                          - generic [ref=f2e356]:
+                            - generic [ref=f2e357]: Live Session
+                            - heading "Building Agents in Joule Studio - Step by Step" [level=3] [ref=f2e364]
+                      - link [ref=f2e367] [cursor=pointer]:
+                        - /url: /live-sessions/joule-in-action-exploring-joule-studio-and-joule-for-consultants
+                        - article [ref=f2e370]:
+                          - generic [ref=f2e372]:
+                            - generic [ref=f2e373]: Live Session
+                            - 'heading "Joule in Action: Exploring Joule Studio and Joule for Consultants for SAP Fieldglass" [level=3] [ref=f2e380]'
+                      - link [ref=f2e383] [cursor=pointer]:
+                        - /url: /live-sessions/getting-started-with-pro-code-agent-development-using-joule-studio
+                        - article [ref=f2e386]:
+                          - generic [ref=f2e388]:
+                            - generic [ref=f2e389]: Live Session
+                            - heading "Vibe Coding AI Agents Using Joule Studio" [level=3] [ref=f2e396]
+                    - button "View more" [ref=f2e399]
+            - generic [ref=f2e405]:
+              - region [ref=f2e406]:
+                - heading "Prerequisites" [level=3] [ref=f2e407]
+                - generic [ref=f2e410]:
+                  - paragraph [ref=f2e411]: "Essential:"
+                  - list [ref=f2e412]:
+                    - listitem [ref=f2e413]: Understanding of Joule.
+              - separator [ref=f2e414]
+              - region [ref=f2e415]:
+                - heading "Products and Roles" [level=3] [ref=f2e416]
+                - generic [ref=f2e417]:
+                  - generic [ref=f2e418]: Consultant
+                  - generic [ref=f2e420]: Developer
+                  - generic [ref=f2e422]: Business User
+                  - generic [ref=f2e424]: SAP Build Code
+              - separator [ref=f2e426]
+              - region [ref=f2e427]:
+                - heading "Appears in" [level=3] [ref=f2e428]
+                - 'link "Learning Journey: Developing with Joule Studio" [ref=f2e431] [cursor=pointer]':
+                  - /url: /learning-journeys/developing-with-joule-studio
+      - contentinfo "Footer" [ref=f2e435]:
+        - generic [ref=f2e436]:
+          - generic [ref=f2e437]:
+            - link "SAP Learning" [ref=f2e439] [cursor=pointer]:
+              - /url: /
+              - text: Learning
+            - generic [ref=f2e441]:
+              - generic [ref=f2e442]:
+                - heading "Quick links" [level=2] [ref=f2e443]
+                - region "Quick links" [ref=f2e444]:
+                  - list "Quick links column" [ref=f2e445]:
+                    - listitem [ref=f2e446]:
+                      - generic [ref=f2e447]:
+                        - text: Download Catalog (
+                        - link "Download Catalog (CSV)" [ref=f2e448] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/csv
+                          - text: CSV
+                        - text: ","
+                        - link "Download Catalog (JSON)" [ref=f2e449] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/json
+                          - text: JSON
+                        - text: ","
+                        - link "Download Catalog (XLSX)" [ref=f2e450] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/xlsx
+                          - text: XLSX
+                        - text: ","
+                        - link "Download Catalog (XML)" [ref=f2e451] [cursor=pointer]:
+                          - /url: https://learning.sap.com/service/catalog-download/xml
+                          - text: XML
+                        - text: )
+                    - listitem [ref=f2e452]:
+                      - link "SAP Learning Hub" [ref=f2e453] [cursor=pointer]:
+                        - /url: https://www.sap.com/training-certification/learning-hub.html
+                    - listitem [ref=f2e454]:
+                      - link "SAP Training Shop" [ref=f2e455] [cursor=pointer]:
+                        - /url: https://training.sap.com
+                    - listitem [ref=f2e456]:
+                      - link "SAP Developer Center" [ref=f2e457] [cursor=pointer]:
+                        - /url: https://developers.sap.com/
+                    - listitem [ref=f2e458]:
+                      - link "SAP Community" [ref=f2e459] [cursor=pointer]:
+                        - /url: https://community.sap.com/
+                    - listitem [ref=f2e460]:
+                      - link "Newsletter" [ref=f2e461] [cursor=pointer]:
+                        - /url: https://www.sap.com/cmp/nl/sap-learning-hub-news/index.html?source=glo-lh-dotcom
+              - generic [ref=f2e462]:
+                - heading "Learning Support" [level=2] [ref=f2e463]
+                - region "Learning Support" [ref=f2e464]:
+                  - list "Learning Support column" [ref=f2e465]:
+                    - listitem [ref=f2e466]:
+                      - link "Get Support" [ref=f2e467] [cursor=pointer]:
+                        - /url: https://learning.sap.com/helpcenter
+                    - listitem [ref=f2e468]:
+                      - link "Share Feedback" [ref=f2e469] [cursor=pointer]:
+                        - /url: https://sapinsights.eu.qualtrics.com/jfe/form/SV_8H9jKmSs8akajD8
+                    - listitem [ref=f2e470]:
+                      - link "Release Notes" [ref=f2e471] [cursor=pointer]:
+                        - /url: https://learning.sap.com/release-notes
+              - generic [ref=f2e472]:
+                - heading "About SAP" [level=2] [ref=f2e473]
+                - region "About SAP" [ref=f2e474]:
+                  - list "About SAP column" [ref=f2e475]:
+                    - listitem [ref=f2e476]:
+                      - link "Company Information" [ref=f2e477] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/company.html
+                    - listitem [ref=f2e478]:
+                      - link "Copyright" [ref=f2e479] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/copyright.html
+                    - listitem [ref=f2e480]:
+                      - link "Trademark" [ref=f2e481] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/trademark.html
+                    - listitem [ref=f2e482]:
+                      - link "Worldwide Directory" [ref=f2e483] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/company/office-locations.html
+                    - listitem [ref=f2e484]:
+                      - link "Careers" [ref=f2e485] [cursor=pointer]:
+                        - /url: https://jobs.sap.com/
+                    - listitem [ref=f2e486]:
+                      - link "News and Press" [ref=f2e487] [cursor=pointer]:
+                        - /url: https://news.sap.com/
+              - generic [ref=f2e488]:
+                - heading "Site Information" [level=2] [ref=f2e489]
+                - region "Site Information" [ref=f2e490]:
+                  - list "Site Information column" [ref=f2e491]:
+                    - listitem [ref=f2e492]:
+                      - link "Privacy" [ref=f2e493] [cursor=pointer]:
+                        - /url: https://learning.sap.com/about/legal/privacy
+                    - listitem [ref=f2e494]:
+                      - link "Terms of Use" [ref=f2e495] [cursor=pointer]:
+                        - /url: https://www.sap.com/about/legal/terms-of-use.html
+                    - listitem [ref=f2e496]:
+                      - link "Legal Disclosure" [ref=f2e497] [cursor=pointer]:
+                        - /url: https://www.sap.com/corporate/en/legal/impressum.html
+                    - listitem [ref=f2e498]:
+                      - link "Do Not Share/Sell My Personal Information (US Learners Only)" [ref=f2e499] [cursor=pointer]:
+                        - /url: https://www.sap.com/registration/dnss.html
+                    - listitem [ref=f2e500]:
+                      - complementary "Open Cookie Preferences Modal" [ref=f2e501]:
+                        - link "Cookie Preferences button. To activate Press Enter." [ref=f2e502] [cursor=pointer]: Cookie Preferences
+          - generic [ref=f2e503]:
+            - link "SAP Facebook" [ref=f2e504] [cursor=pointer]:
+              - /url: https://www.facebook.com/SAP
+              - img "SAP Facebook" [ref=f2e505]
+            - link "SAP Youtube" [ref=f2e506] [cursor=pointer]:
+              - /url: https://www.youtube.com/SAPCommunities
+              - img "SAP Youtube" [ref=f2e507]
+            - link "SAP LinkedIn" [ref=f2e508] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/sap
+              - img "SAP LinkedIn" [ref=f2e509]
+          - button "Scroll to top" [ref=f2e511] [cursor=pointer]
+    - region "Notifications Alt+T"
+  - alert [ref=f2e515]

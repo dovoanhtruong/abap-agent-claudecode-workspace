@@ -18,14 +18,14 @@
     ".claude/commands/sap-dev-fs-analytic-transactional-app.md": "1642f8a5eae980edf30b524d50e9c964bf2abb65ca4655089d6ba0df3dab7474",
     ".claude/commands/sap-dev-fs-analytic.md": "55966df69d572b3cce458e5c67aa6902deb29ab93d07a3c9f43932334962522a",
     ".claude/commands/sap-handoff.md": "a681812b929f193f1659f27baa4358d159f0c32758d014e992d796ed6ca803d6",
-    ".claude/commands/sap-project-init.md": "60133dc6fb5ee253fba1ebba09b9489e9b3a22eac3f8d9b04bc79b3949fe0a47",
-    ".claude/commands/sap-resume.md": "fbde57c8083a4dee2708fe5d0b9a86dfe01e3703bbbe2eedea18abcf9ba76e3a",
+    ".claude/commands/sap-project-init.md": "3745d7d5fa96d4b3d8460d0345bcdf5ce52d26b4e4b8f1efcb70bee152bff4aa",
+    ".claude/commands/sap-resume.md": "e1c4f4a1be512b9aa67c45777c3f2f027c0f6fe45d7a6b377977b90901ae1881",
     ".claude/commands/sap-sync.md": "4bf18435ee13f24c591c01d12b28d38f42de017d64af3a006e81cde2c5c955f2",
     ".claude/commands/sap-task.md": "465dec99e047383b4d415a87ff95ce8a3c5c94948ccfcbac337a412db00b865b",
-    ".claude/rules/sap-dev-rule.md": "8c5c780fe31dd33af4c12c23524af09d5ae6022aeca82f6f4041e40a94f027f4",
+    ".claude/rules/sap-dev-rule.md": "3dd26a4c357cdce7090a4dee4b06acf69de099110713883e39533257e01f966e",
     ".claude/scripts/agy-build.mjs": "3c15c859712fb42d2f7376d77e313ef921403571c81012b100d584aa8fdb7291",
     ".claude/scripts/agy/agent-map.json": "7d3921d3fce09710d794757ac8dc7013a0cddc03d06f40620a8c6c6311a2e067",
-    ".claude/scripts/agy/rule-addendum.md": "ebcf9a50383a6f7d9b349cb55ae7098e514e4be8a4d5b7aeadd2c624bbba1e4a",
+    ".claude/scripts/agy/rule-addendum.md": "7bfb73127a2c987f995e340cfadcad12be78b3f8a9b1af920dbe838d4a67dff8",
     "CLAUDE.md": "284589d6f42a8eb70843f6dd3ff3bff303ab922b5bd8e722055f86d4f97ebe48"
   }
 }

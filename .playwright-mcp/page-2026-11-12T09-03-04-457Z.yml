@@ -1,0 +1,76 @@
+- generic [ref=f11e1]:
+  - generic [ref=f11e2]: This XML file does not appear to have any style information associated with it. The document tree is shown below.
+  - generic [ref=f11e4]:
+    - generic [ref=f11e5]:
+      - generic [ref=f11e6] [cursor=pointer]
+      - generic [ref=f11e7]:
+        - text: <edmx:Edmx
+        - generic [ref=f11e8]: xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx"
+        - generic [ref=f11e9]: Version="4.0"
+        - text: ">"
+    - generic [ref=f11e10]:
+      - generic [ref=f11e11]:
+        - generic [ref=f11e12]:
+          - generic [ref=f11e13] [cursor=pointer]
+          - generic [ref=f11e14]:
+            - text: <edmx:Reference
+            - generic [ref=f11e15]: Uri="https://sap.github.io/odata-vocabularies/vocabularies/Common.xml"
+            - text: ">"
+        - generic [ref=f11e18]:
+          - text: <edmx:Include
+          - generic [ref=f11e19]: Namespace="com.sap.vocabularies.Common.v1"
+          - generic [ref=f11e20]: Alias="Common"
+          - text: />
+        - generic [ref=f11e21]: </edmx:Reference>
+      - generic [ref=f11e23]:
+        - generic [ref=f11e24]:
+          - generic [ref=f11e25] [cursor=pointer]
+          - generic [ref=f11e26]:
+            - text: <edmx:Reference
+            - generic [ref=f11e27]: Uri="https://sap.github.io/odata-vocabularies/vocabularies/UI.xml"
+            - text: ">"
+        - generic [ref=f11e30]:
+          - text: <edmx:Include
+          - generic [ref=f11e31]: Namespace="com.sap.vocabularies.UI.v1"
+          - generic [ref=f11e32]: Alias="UI"
+          - text: />
+        - generic [ref=f11e33]: </edmx:Reference>
+      - generic [ref=f11e35]:
+        - generic [ref=f11e36]:
+          - generic [ref=f11e37] [cursor=pointer]
+          - generic [ref=f11e38]:
+            - text: <edmx:Reference
+            - generic [ref=f11e39]: Uri="https://sap.github.io/odata-vocabularies/vocabularies/Communication.xml"
+            - text: ">"
+        - generic [ref=f11e42]:
+          - text: <edmx:Include
+          - generic [ref=f11e43]: Namespace="com.sap.vocabularies.Communication.v1"
+          - generic [ref=f11e44]: Alias="Communication"
+          - text: />
+        - generic [ref=f11e45]: </edmx:Reference>
+      - generic [ref=f11e47]:
+        - generic [ref=f11e48]:
+          - generic [ref=f11e49] [cursor=pointer]
+          - generic [ref=f11e50]:
+            - text: <edmx:Reference
+            - generic [ref=f11e51]: Uri="/sap/opu/odata4/sap/zui_zps07_installation/srvd/sap/zui_zps07_installation/0001/$metadata"
+            - text: ">"
+        - generic [ref=f11e54]:
+          - text: <edmx:Include
+          - generic [ref=f11e55]: Namespace="com.sap.gateway.srvd.zui_zps07_installation.v0001"
+          - generic [ref=f11e56]: Alias="SAP__self"
+          - text: />
+        - generic [ref=f11e57]: </edmx:Reference>
+      - generic [ref=f11e59]:
+        - generic [ref=f11e60]:
+          - generic [ref=f11e61] [cursor=pointer]
+          - generic [ref=f11e62]: <edmx:DataServices>
+        - generic [ref=f11e64]:
+          - generic [ref=f11e65]:
+            - text: <Schema
+            - generic [ref=f11e66]: xmlns="http://docs.oasis-open.org/odata/ns/edm"
+            - generic [ref=f11e67]: Namespace="local"
+            - text: ">"
+          - generic [ref=f11e68]: </Schema>
+        - generic [ref=f11e69]: </edmx:DataServices>
+    - generic [ref=f11e71]: </edmx:Edmx>

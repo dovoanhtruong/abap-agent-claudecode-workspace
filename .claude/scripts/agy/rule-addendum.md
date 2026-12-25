@@ -11,7 +11,7 @@ This workspace has ONE source of truth: `.claude/` (authored for Claude Code). T
 | `[Agent: y]`, "Agent tool with `subagent_type: y`" | Invoke the custom subagent `y` (`.agents/agents/y.md`) in the SAME workspace — never in an isolated branch/worktree mode (rule §1). Pass exactly the input/output paths the step names. If the subagent is unavailable, errors, or hangs: do the step inline yourself, following `.agents/agents/y.md` with the same write discipline (rule §12). |
 | `ToolSearch`, "deferred MCP tool stub" | Not applicable: MCP tools are listed directly. Rule §9 still applies — confirm the server is connected before first use. |
 | MCP tool id `mcp__<server>__<tool>` (e.g. `mcp__sap_bmw_dev__SAP`) | Same server and tool names: server `sap_bmw_dev`, tool `SAP`. |
-| Rule §4 session title (`mcp__ccd_session_mgmt__set_session_title`) | Not available — skip that step silently. |
+| Rule §4 session title (`mcp__claude-vscode__renameSession` / `mcp__ccd_session_mgmt__set_session_title`) | Not available — skip that step silently. |
 | `WebFetch` / `WebSearch` | Your built-in web search / URL reading tools. |
 | Claude-only built-ins (`/code-review`, `/simplify`, Artifact, ScheduleWakeup, …) | Not available — use the workspace workflow (`/sap-dev-code-review`, …) or do it inline. |
 | Model names `opus` / `sonnet` | The Lead / Executor tiers of `.agents/agents/*`. |

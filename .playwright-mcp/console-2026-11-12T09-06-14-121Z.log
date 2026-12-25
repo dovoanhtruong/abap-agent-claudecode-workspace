@@ -1,0 +1,91 @@
+[    2891ms] [INFO] 2026-11-12 16:06:16 Device API logging initialized - DEVICE @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:315
+[    2958ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:849
+[    3094ms] [ERROR] 2026-11-12 16:06:17.214199 [since 1.119] 'sap.ushell.renderers.fiori2.RendererExtensions' is deprecated. Please use 'sap.ushell.Container.getRenderer('fiori2')' instead. -  sap.ushell.renderers.fiori2.RendererExtensions @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[    3103ms] [ERROR] 2026-11-12 16:06:17.223699 [since 1.120] 'sap.ushell.renderers.fiori2.Renderer' is deprecated. Please use 'sap.ushell.services.Extension / sap.ushell.services.FrameBoundExtension' instead. -  sap.ushell.renderers.fiori2.Renderer @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[    3203ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://my439328.s4hana.cloud.sap/favicon.ico:1
+[    4509ms] Uncaught (in promise) Error: PostMessageManager is not initialized.
+    at sendRequestToAllApplications (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-3.js:11:8303)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:1012:7047)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:9:19587)
+[   21326ms] [ERROR] 2026-11-12 16:06:35.449099 Component.create() failed - TypeError: Cannot read properties of undefined (reading 'binding') sap.ui.core.Component 
+ TypeError: Cannot read properties of undefined (reading 'binding')
+    at c.updateAggregation (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:1192:4643)
+    at c.init (https://ui5.sap.com/1.148.10/resources/sap/ushell/components/shell/PostLoadingHeaderEnhancement/Component-preload.js:3:1409)
+    at https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:2755
+    at c.constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:2872)
+    at c.constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:687:3485)
+    at new c (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:657:4578)
+    at f (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:687:26933)
+    at https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:687:28712
+    at j (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:4377)
+    at https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:687:28692 @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   22761ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'getInfo')
+    at #l (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-ext-light-3.js:643:838)
+[   23039ms] [ASSERT] EventProvider.attachEvent: oListener must be empty or an object @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:55
+[   23076ms] [LOG] attachLogoutHandler @ https://app.live.built-in-support.cloud.sap/dsx-fiori-plugin/Component-preload.js:2
+[   23297ms] [ERROR] 2026-11-12 16:06:37.419500 [since 1.120] Deprecated API call of 'sap.ushell.Container.getRenderer'. Please use 'sap.ushell.services.Extension' instead. -  sap.ushell.Container @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23311ms] [ERROR] 2026-11-12 16:06:37.434199 [since 1.120] 'sap.ushell.services.ShellNavigation' is deprecated. Please use 'sap.ushell.services.Navigation' instead. -  sap.ushell.services.ShellNavigation @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23349ms] TypeError: Cannot read properties of null (reading 'componentInstance')
+    at c._onAppLoaded (https://my439328.s4hana.cloud.sap/sap/bc/ui5_ui5/sap/nw_aps_bld_wiz/~D903F330FBFEE2A125AA224CC577AAEF~5/Component-preload.js:5:1348)
+    at c._onServicesRetrieved (https://my439328.s4hana.cloud.sap/sap/bc/ui5_ui5/sap/nw_aps_bld_wiz/~D903F330FBFEE2A125AA224CC577AAEF~5/Component-preload.js:5:833)
+[   23352ms] [ERROR] 2026-11-12 16:06:37.474099 [since 1.120] 'sap.ushell.services.CrossApplicationNavigation' is deprecated. Please use 'sap.ushell.services.Navigation' instead. -  sap.ushell.services.CrossApplicationNavigation @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23352ms] [ERROR] 2026-11-12 16:06:37.474500 [since 1.120] Deprecated API call of 'sap.ushell.services.CrossApplicationNavigation.isInitialNavigationAsync'. Please use 'sap.ushell.services.Navigation#isInitialNavigation' instead. -  sap.ushell.services.CrossApplicationNavigation @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23352ms] [ERROR] 2026-11-12 16:06:37.474599 [since 1.120] Deprecated API call of 'sap.ushell.services.CrossApplicationNavigation.hrefForExternalAsync'. Please use 'sap.ushell.services.Navigation#getHref' instead. -  sap.ushell.services.CrossApplicationNavigation @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23359ms] [ERROR] 2026-11-12 16:06:37.482099 [since 1.120] 'sap.ushell.services.NavTargetResolution' is deprecated. Please use 'sap.ushell.services.Navigation' instead. -  sap.ushell.services.NavTargetResolution @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23360ms] [ERROR] 2026-11-12 16:06:37.482399 [since 1.77] Deprecated API call of 'sap.ushell.Container.getService'. Please use 'sap.ushell.Container.getServiceAsync' instead. -  sap.ushell.Container @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23360ms] [ERROR] 2026-11-12 16:06:37.482699 [since 1.120] Deprecated API call of 'sap.ushell.services.NavTargetResolution.resolveHashFragment'. This API has been discontinued. -  sap.ushell.services.NavTargetResolution @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   23474ms] Uncaught (in promise) Error: Could not resolve Shell-home
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-3.js:132:3634)
+[   23599ms] [ERROR] 2026-11-12 16:06:37.721800 [FUTURE FATAL] __component18: The registered Event Listener 'init' must not have a return value. -   @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   24340ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:215
+[   24341ms] [ERROR] 2026-11-12 16:06:38.463199 Error: resource sap/cux/home/i18n/manifest.json could not be loaded from https://ui5.sap.com/1.148.10/resources/sap/cux/home/i18n/manifest.json. Check for 'file not found' or parse errors. Reason:  -   @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   24728ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://my439328.s4hana.cloud.sap/sap/opu/odata4/sap/api_task_center_client/default/sap/api_task_center_client/0001/tasks/$count:1
+[   25402ms] [ERROR] 2026-11-12 16:06:39.524300 [since 1.120] 'sap.ushell.services.UsageAnalytics' is deprecated. The corresponding cloud service 'SAP Web Analytics' has been retired. -  sap.ushell.services.UsageAnalytics @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26329ms] [ERROR] 2026-11-12 16:06:40.451300 adding element with duplicate id '__component19---WorkArea' -   @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26329ms] [ERROR] 2026-11-12 16:06:40.451699 The following error occurred while displaying routing target with name 'TargetWorkArea': Error: Error: adding element with duplicate id '__component19---WorkArea' -   @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26330ms] Uncaught (in promise) Error: Error: adding element with duplicate id '__component19---WorkArea'
+    at i (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:747:424)
+    at e (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:651:709)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:2670)
+    at constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:2872)
+    at constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:729:1400)
+    at constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:127:1101)
+    at c (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:657:4578)
+    at c (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:657:4578)
+    at f (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:556:1330)
+    at w (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:556:2107)
+    at n (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:520:9496)
+    at j (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:4377)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:687:5876)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:520:9743)
+[   26330ms] Uncaught (in promise) Error: Error: adding element with duplicate id '__component19---WorkArea'
+    at i (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:747:424)
+    at e (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:651:709)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:2670)
+    at constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:2872)
+    at constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:729:1400)
+    at constructor (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:127:1101)
+    at c (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:657:4578)
+    at c (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:657:4578)
+    at f (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:556:1330)
+    at w (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:556:2107)
+    at n (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:520:9496)
+    at j (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:639:4377)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:687:5876)
+    at <anonymous> (https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/core-min-2.js:520:9743)
+[   26559ms] [ERROR] 2026-11-12 16:06:40.681899 [since 1.120] 'sap.ushell.services.Personalization' is deprecated. Please use 'sap.ushell.services.PersonalizationV2' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26570ms] [ERROR] 2026-11-12 16:06:40.692899 [since 1.120] Deprecated API call of 'sap.ushell.services.Personalization.getContainer'. Please use 'sap.ushell.services.PersonalizationV2#getContainer' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26572ms] [ERROR] 2026-11-12 16:06:40.694300 [since 1.120] 'sap.ushell.services.Personalization.ContextContainer' is deprecated. Please use 'sap.ushell.services.PersonalizationV2.ContextContainer' instead. -  sap.ushell.services.Personalization.ContextContainer @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26572ms] [ERROR] 2026-11-12 16:06:40.694399 [since 1.120] Deprecated API call of 'sap.ushell.services.Personalization.ContextContainer#clear'. Please use 'sap.ushell.services.PersonalizationV2.ContextContainer#clearData' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26572ms] [ERROR] 2026-11-12 16:06:40.694599 [since 1.120] Deprecated API call of 'sap.ushell.services.Personalization.ContextContainer#load'. Please use 'sap.ushell.services.PersonalizationV2.ContextContainer#load' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26969ms] [ERROR] 2026-11-12 16:06:41.091699 [since 1.120] Deprecated API call of 'sap.ushell.services.Personalization.ContextContainer#getItemValue'. Please use 'sap.ushell.services.PersonalizationV2.ContextContainer#getItemValue' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26969ms] [ERROR] 2026-11-12 16:06:41.091899 [since 1.120] Deprecated API call of 'sap.ushell.services.Personalization.ContextContainer#setItemValue'. Please use 'sap.ushell.services.PersonalizationV2.ContextContainer#setItemValue' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   26969ms] [ERROR] 2026-11-12 16:06:41.092000 [since 1.120] Deprecated API call of 'sap.ushell.services.Personalization.ContextContainer#save'. Please use 'sap.ushell.services.PersonalizationV2.ContextContainer#save' instead. -  sap.ushell.services.Personalization @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   27017ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdn-us01.walkme.cloud.sap/player/resources/wmjQuery360.js:2
+[   27240ms] [ERROR] 2026-11-12 16:06:41.362199 Illegal Parameter Key, less than 40 characters and [A-Za-z0-9.-_]+ :"SoldProduct " -   @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:49
+[   28241ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdn-us01.walkme.cloud.sap/player/resources/wmjQuery360.js:2
+[   28242ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdn-us01.walkme.cloud.sap/player/resources/wmjQuery360.js:2
+[   28458ms] [ASSERT] could not find any translatable text for key 'title' in bundle file(s): '/sap/bc/ui5_ui5/sap/ux_workarea/i18n/i18n_vi.properties', '/sap/bc/ui5_ui5/sap/ux_workarea/i18n/i18n_en.properties', '/sap/bc/ui5_ui5/sap/ux_workarea/i18n/i18n.properties' @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:55
+[   28458ms] [ASSERT] could not find any translatable text for key 'title' in bundle file(s): '/sap/bc/ui5_ui5/sap/ux_workarea/i18n/i18n_vi.properties', '/sap/bc/ui5_ui5/sap/ux_workarea/i18n/i18n_en.properties', '/sap/bc/ui5_ui5/sap/ux_workarea/i18n/i18n.properties' @ https://ui5.sap.com/1.148.10/resources/sap/ushell_abap/bootstrap/evo/abap.js:55
+[   33429ms] [WARNING] The resource https://cdn-us01.walkme.cloud.sap/users/5a87a87ad4a64bae99f855e2c612e530/2608latest/data_dd69898fe4ce41ea934c31d90dc5351e.json was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://my439328.s4hana.cloud.sap/ui?sap-client=100&sap-language=VI#Shell-home:1
+[   38568ms] [WARNING] The resource https://cdn-us01.walkme.cloud.sap/users/5a87a87ad4a64bae99f855e2c612e530/2608latest/data_dd69898fe4ce41ea934c31d90dc5351e.json was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://my439328.s4hana.cloud.sap/ui?sap-client=100&sap-language=VI#Shell-home:1

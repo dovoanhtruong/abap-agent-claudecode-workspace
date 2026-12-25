@@ -1,0 +1,100 @@
+- generic [ref=f12e1]:
+  - generic:
+    - status
+    - status
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f12e8]:
+    - complementary "System Information Bar - Customizing H9S/100" [ref=f12e10]:
+      - complementary [ref=f12e11]:
+        - generic [ref=f12e12]:
+          - generic [aria-hidden] [ref=f12e13]: 
+          - generic [ref=f12e14]: Customizing
+          - generic [ref=f12e17]: H9S/100
+    - banner "Shell Bar" [ref=f12e25]:
+      - link [ref=f12e28] [cursor=pointer]:
+        - /url: "#Shell-home"
+      - generic [ref=f12e32]:
+        - group "Additional Info" [ref=f12e33]
+        - button [ref=f12e36] [cursor=pointer]:
+          - img "Avatar TDVAT" [ref=f12e40]
+    - generic [ref=f12e44]:
+      - text:       
+      - main "Content" [ref=f12e50]:
+        - article [ref=f12e59]:
+          - generic "List Report Header" [ref=f12e60]:
+            - generic [ref=f12e61]:
+              - button "Standard" [expanded]
+              - generic [ref=f12e63]:
+                - generic [ref=f12e68]:
+                  - heading "Standard" [level=2] [ref=f12e70]
+                  - button "View Standard" [ref=f12e72] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f12e74]: 
+                - button "Share (Ctrl+Shift+S)" [ref=f12e79] [cursor=pointer]:
+                  - generic [ref=f12e80]:
+                    - generic [aria-hidden] [ref=f12e81]: 
+                    - text: 
+          - region "Expanded header" [ref=f12e84]:
+            - generic [ref=f12e90]:
+              - generic [ref=f12e91]:
+                - generic [ref=f12e93]:
+                  - generic [ref=f12e94]: Company Code / Công ty
+                  - generic [aria-hidden] [ref=f12e95]: :*
+                - generic [ref=f12e98]:
+                  - textbox "Company Code / Công ty" [ref=f12e99]
+                  - button "Show Value Help" [ref=f12e101] [cursor=pointer]: 
+              - generic [ref=f12e102]:
+                - generic [ref=f12e104]:
+                  - generic [ref=f12e105]: Project / Mã dự án
+                  - generic [aria-hidden] [ref=f12e106]: :*
+                - generic [ref=f12e109]:
+                  - textbox "Project / Mã dự án" [ref=f12e110]
+                  - button "Show Value Help" [ref=f12e112] [cursor=pointer]: 
+              - generic [ref=f12e113]:
+                - generic [ref=f12e115]:
+                  - generic [ref=f12e116]: WBS Element / Khu vực (WBS cấp 2)
+                  - generic [aria-hidden] [ref=f12e117]: :*
+                - generic [ref=f12e120]:
+                  - textbox "WBS Element / Khu vực (WBS cấp 2)" [ref=f12e121]
+                  - button "Show Value Help" [ref=f12e123] [cursor=pointer]: 
+              - generic [ref=f12e124]:
+                - generic [ref=f12e126]:
+                  - generic [ref=f12e127]: Product / Dòng sản phẩm
+                  - generic [aria-hidden] [ref=f12e128]: ":"
+                - generic [ref=f12e131]:
+                  - textbox "Product / Dòng sản phẩm" [ref=f12e132]
+                  - button "Show Value Help" [ref=f12e134] [cursor=pointer]: 
+              - generic [ref=f12e135]:
+                - generic [ref=f12e137]:
+                  - generic [ref=f12e138]: Period Type / Kỳ xem
+                  - generic [aria-hidden] [ref=f12e139]: :*
+                - generic [ref=f12e142]:
+                  - combobox "Period Type / Kỳ xem" [ref=f12e143]
+                  - button "Show Value Help" [ref=f12e145] [cursor=pointer]: 
+              - generic [ref=f12e146]:
+                - generic [ref=f12e148]:
+                  - generic [ref=f12e149]: Year / Năm
+                  - generic [aria-hidden] [ref=f12e150]: ":"
+                - generic [ref=f12e153]:
+                  - textbox "Year / Năm" [ref=f12e154]
+                  - button "Show Value Help" [ref=f12e156] [cursor=pointer]: 
+              - generic [ref=f12e157]:
+                - generic [ref=f12e159]:
+                  - generic [ref=f12e160]: Week / Tuần
+                  - generic [aria-hidden] [ref=f12e161]: ":"
+                - generic [ref=f12e164]:
+                  - textbox "Week / Tuần" [ref=f12e165]
+                  - button "Show Value Help" [ref=f12e167] [cursor=pointer]: 
+              - generic [ref=f12e168]:
+                - generic [ref=f12e170]:
+                  - generic [ref=f12e171]: Month / Tháng
+                  - generic [aria-hidden] [ref=f12e172]: ":"
+                - generic [ref=f12e175]:
+                  - textbox "Month / Tháng" [ref=f12e176]
+                  - button "Show Value Help" [ref=f12e178] [cursor=pointer]: 
+              - generic [ref=f12e179]:
+                - button "Go" [ref=f12e180] [cursor=pointer]
+                - button "Adapt Filters" [ref=f12e183] [cursor=pointer]
+            - button "Collapse Header" [ref=f12e186] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f12e188]: 
